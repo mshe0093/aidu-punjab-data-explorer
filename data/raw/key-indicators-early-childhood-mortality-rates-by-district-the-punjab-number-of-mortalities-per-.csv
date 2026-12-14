@@ -1,0 +1,47 @@
+﻿Indicators,Infant Mortality Rate,Child Mortality Rate,"Under-five Mortality
+Rate"
+Definition,Probability of dying between birth and the first birthday,Probability of dying between the first and the fifth birthdays,Probability of dying between birth and the fifth birthday
+The Punjab,60,9,69
+Male,61,9,69
+Female,59,10,68
+Rural,66,11,76
+All Urban,49,6,55
+Major Cities,42,6,48
+Other Urban,56,7,62
+Districts,,,
+Bahawalpur,61,11,72
+Bahawalnagar,62,9,71
+RY Khan,56,11,66
+DG Khan,53,11,63
+Layyah,54,7,61
+Muzaffargarh,77,9,86
+Rajanpur,54,8,62
+Faisalabad,63,9,72
+Chiniot,85,10,94
+Jhang,81,9,90
+TT Singh,61,14,74
+Gujranwala,41,12,52
+Gujrat,52,6,58
+Hafizabad,97,13,109
+Mandi Bahauddin,62,4,66
+Narowal,50,3,53
+Sialkot,55,6,60
+Lahore,38,6,44
+Kasur,73,7,80
+Nankana Sahib,76,11,86
+Sheikhupura,56,8,64
+Multan,59,12,70
+Khanewal,81,14,93
+Lodhran,88,19,105
+Vehari,75,10,84
+Rawalpindi,35,7,41
+Attock,40,9,48
+Chakwal,38,5,43
+Jhelum,56,5,61
+Sahiwal,66,11,76
+Okara,72,12,83
+Pakpattan,61,11,72
+Sargodha,72,6,78
+Bhakkar,74,5,78
+Khushab,72,15,86
+Mianwali,66,14,79
