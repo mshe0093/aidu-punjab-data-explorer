@@ -1,0 +1,19 @@
+indicator_id,indicator_code,indicator_name,sector,unit,source_dataset,description
+1,literacy_rate_overall,Overall Literacy Ratio (Age 10+),Education,%,Punjab Literacy Ratio (1998 & 2017 Censuses),Percentage of population aged 10+ who can read and write.
+2,literacy_rate_urban,Urban Literacy Ratio,Education,%,Punjab Literacy Ratio (1998 & 2017 Censuses),Urban population literacy ratio from the 2017 Census.
+3,literacy_rate_rural,Rural Literacy Ratio,Education,%,Punjab Literacy Ratio (1998 & 2017 Censuses),Rural population literacy ratio from the 2017 Census (NULL where district is 100% urban).
+4,literacy_rate_male,Male Literacy Ratio,Education,%,Punjab Literacy Ratio (1998 & 2017 Censuses),Male literacy ratio from the 2017 Census.
+5,literacy_rate_female,Female Literacy Ratio,Education,%,Punjab Literacy Ratio (1998 & 2017 Censuses),Female literacy ratio from the 2017 Census.
+6,infant_mortality_rate,Infant Mortality Rate (IMR),Health,"per 1,000 live births",MICS Punjab Early Childhood Mortality Rates,Probability of dying between birth and the first birthday.
+7,child_mortality_rate,Child Mortality Rate (CMR),Health,"per 1,000 live births",MICS Punjab Early Childhood Mortality Rates,Probability of dying between the first and the fifth birthdays.
+8,under_five_mortality_rate,Under-Five Mortality Rate (U5MR),Health,"per 1,000 live births",MICS Punjab Early Childhood Mortality Rates,Probability of dying between birth and the fifth birthday.
+9,hospitals_reporting_count,Reporting Hospitals Count,Health,hospitals,Punjab Hospital Bed Statistics,Total distinct hospitals reporting bed capacity in the district.
+10,isolation_beds_allocated,Isolation Ward Beds Allocated,Health,beds,Punjab Hospital Bed Statistics,Total isolation ward/room beds allocated across district hospitals.
+11,isolation_beds_filled,Isolation Ward Beds Filled,Health,beds,Punjab Hospital Bed Statistics,Total isolation ward/room beds currently occupied.
+12,isolation_beds_vacant,Isolation Ward Beds Vacant,Health,beds,Punjab Hospital Bed Statistics,Total isolation ward/room beds available.
+13,hdu_beds_allocated,HDU Beds Allocated,Health,beds,Punjab Hospital Bed Statistics,Total High Dependency Unit (HDU) beds allocated across district hospitals.
+14,hdu_beds_filled,HDU Beds Filled,Health,beds,Punjab Hospital Bed Statistics,Total High Dependency Unit (HDU) beds currently occupied.
+15,hdu_beds_vacant,HDU Beds Vacant,Health,beds,Punjab Hospital Bed Statistics,Total High Dependency Unit (HDU) beds available.
+16,ventilators_allocated,Ventilators Allocated,Health,units,Punjab Hospital Bed Statistics,Total ventilators allocated across district hospitals.
+17,ventilators_filled,Ventilators Filled,Health,units,Punjab Hospital Bed Statistics,Total ventilators currently in use.
+18,ventilators_vacant,Ventilators Vacant,Health,units,Punjab Hospital Bed Statistics,Total ventilators currently vacant.

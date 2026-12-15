@@ -1,0 +1,928 @@
+hospital_name,category,hospital_type,raw_city_tehsil,district_name,bed_type,allocated,filled,vacant
+"Mayo Hospital, Lahore",General/Covid,SHC&MED Hospitals,Lahore,Lahore,Isolation wards / Rooms,92,12,80
+"Jinnah Hospital, Lahore.",General/Covid,SHC&MED Hospitals,Lahore,Lahore,Isolation wards / Rooms,0,0,0
+"Sir Ganga Ram Hospital, Lahore",General/Covid,SHC&MED Hospitals,Lahore,Lahore,Isolation wards / Rooms,22,2,20
+"Lahore General Hospital, Lahore",General/Covid,SHC&MED Hospitals,Lahore,Lahore,Isolation wards / Rooms,10,10,0
+"Services Hospital, Lahore",General/Covid,SHC&MED Hospitals,Lahore,Lahore,Isolation wards / Rooms,82,65,17
+"Govt. M. Nawaz Sharif Teaching Hospital, Yakki Gate, Lahore",General,SHC&MED Hospitals,Lahore,Lahore,Isolation wards / Rooms,20,0,20
+"Government Kot Khawaja Saeed Teaching Hospital, Lahore",General,SHC&MED Hospitals,Lahore,Lahore,Isolation wards / Rooms,9,5,4
+"Children's Hospital & The Institute of Child Health, Lahore",Specialized,SHC&MED Hospitals,Lahore,Lahore,Isolation wards / Rooms,36,2,34
+Punjab Institute of Neurosciences,Specialized,SHC&MED Hospitals,Lahore,Lahore,Isolation wards / Rooms,6,0,6
+"Punjab Institute of Cardiology, Lahore",Specialized,SHC&MED Hospitals,Lahore,Lahore,Isolation wards / Rooms,5,1,4
+"PKLI, Lahore",Specialized,SHC&MED Hospitals,Lahore,Lahore,Isolation wards / Rooms,13,5,8
+"Lady Willingdon Hospital, Lahore",Specialized,SHC&MED Hospitals,Lahore,Lahore,Isolation wards / Rooms,4,0,4
+Lady Aitchison Hospital Lahore,Specialized,SHC&MED Hospitals,Lahore,Lahore,Isolation wards / Rooms,10,0,10
+Government Teaching Hospital Shahdara Lahore,Non-Covid,SHC&MED Hospitals,Lahore,Lahore,Isolation wards / Rooms,0,0,0
+Govt. Mian Munshi DHQ-I Teaching Hospital Lahore,Non-Covid,SHC&MED Hospitals,Lahore,Lahore,Isolation wards / Rooms,19,0,19
+"Govt. Siad Mitha Teaching Hospital, Lahore.",Non-Covid,SHC&MED Hospitals,Lahore,Lahore,Isolation wards / Rooms,3,0,3
+Govt.Mozang Teaching Hospital Lahore.,Non-Covid,SHC&MED Hospitals,Lahore,Lahore,Isolation wards / Rooms,0,0,0
+"Punjab Dental Hospital, Lahore",Specialized,SHC&MED Hospitals,Lahore,Lahore,Isolation wards / Rooms,0,0,0
+"Punjab Institute of Mental Health, Lahore",Specialized,SHC&MED Hospitals,Lahore,Lahore,Isolation wards / Rooms,0,0,0
+"Camp Jail, Lahore",Field,SHC&MED Hospitals,Lahore,Lahore,Isolation wards / Rooms,0,0,0
+Expo Field Hospital Lahore,Field,SHC&MED Hospitals,Lahore,Lahore,Isolation wards / Rooms,60,0,60
+"Mayo Hospital, Lahore",General/Covid,SHC&MED Hospitals,Lahore,Lahore,HDUs,234,127,107
+"Jinnah Hospital, Lahore.",General/Covid,SHC&MED Hospitals,Lahore,Lahore,HDUs,164,71,93
+"Sir Ganga Ram Hospital, Lahore",General/Covid,SHC&MED Hospitals,Lahore,Lahore,HDUs,50,32,18
+"Lahore General Hospital, Lahore",General/Covid,SHC&MED Hospitals,Lahore,Lahore,HDUs,70,63,7
+"Services Hospital, Lahore",General/Covid,SHC&MED Hospitals,Lahore,Lahore,HDUs,25,24,1
+"Govt. M. Nawaz Sharif Teaching Hospital, Yakki Gate, Lahore",General,SHC&MED Hospitals,Lahore,Lahore,HDUs,70,12,58
+"Government Kot Khawaja Saeed Teaching Hospital, Lahore",General,SHC&MED Hospitals,Lahore,Lahore,HDUs,4,1,3
+"Children's Hospital & The Institute of Child Health, Lahore",Specialized,SHC&MED Hospitals,Lahore,Lahore,HDUs,6,0,6
+Punjab Institute of Neurosciences,Specialized,SHC&MED Hospitals,Lahore,Lahore,HDUs,10,2,8
+"Punjab Institute of Cardiology, Lahore",Specialized,SHC&MED Hospitals,Lahore,Lahore,HDUs,0,0,0
+"PKLI, Lahore",Specialized,SHC&MED Hospitals,Lahore,Lahore,HDUs,7,0,7
+"Lady Willingdon Hospital, Lahore",Specialized,SHC&MED Hospitals,Lahore,Lahore,HDUs,4,0,4
+Lady Aitchison Hospital Lahore,Specialized,SHC&MED Hospitals,Lahore,Lahore,HDUs,3,0,3
+Government Teaching Hospital Shahdara Lahore,Non-Covid,SHC&MED Hospitals,Lahore,Lahore,HDUs,0,0,0
+Govt. Mian Munshi DHQ-I Teaching Hospital Lahore,Non-Covid,SHC&MED Hospitals,Lahore,Lahore,HDUs,0,0,0
+"Govt. Siad Mitha Teaching Hospital, Lahore.",Non-Covid,SHC&MED Hospitals,Lahore,Lahore,HDUs,0,0,0
+Govt.Mozang Teaching Hospital Lahore.,Non-Covid,SHC&MED Hospitals,Lahore,Lahore,HDUs,0,0,0
+"Punjab Dental Hospital, Lahore",Specialized,SHC&MED Hospitals,Lahore,Lahore,HDUs,0,0,0
+"Punjab Institute of Mental Health, Lahore",Specialized,SHC&MED Hospitals,Lahore,Lahore,HDUs,0,0,0
+"Camp Jail, Lahore",Field,SHC&MED Hospitals,Lahore,Lahore,HDUs,0,0,0
+Expo Field Hospital Lahore,Field,SHC&MED Hospitals,Lahore,Lahore,HDUs,280,40,240
+"Mayo Hospital, Lahore",General/Covid,SHC&MED Hospitals,Lahore,Lahore,Ventilators,86,70,16
+"Jinnah Hospital, Lahore.",General/Covid,SHC&MED Hospitals,Lahore,Lahore,Ventilators,50,39,11
+"Sir Ganga Ram Hospital, Lahore",General/Covid,SHC&MED Hospitals,Lahore,Lahore,Ventilators,20,7,13
+"Lahore General Hospital, Lahore",General/Covid,SHC&MED Hospitals,Lahore,Lahore,Ventilators,40,39,1
+"Services Hospital, Lahore",General/Covid,SHC&MED Hospitals,Lahore,Lahore,Ventilators,32,32,0
+"Govt. M. Nawaz Sharif Teaching Hospital, Yakki Gate, Lahore",General,SHC&MED Hospitals,Lahore,Lahore,Ventilators,10,7,3
+"Government Kot Khawaja Saeed Teaching Hospital, Lahore",General,SHC&MED Hospitals,Lahore,Lahore,Ventilators,3,2,1
+"Children's Hospital & The Institute of Child Health, Lahore",Specialized,SHC&MED Hospitals,Lahore,Lahore,Ventilators,6,1,5
+Punjab Institute of Neurosciences,Specialized,SHC&MED Hospitals,Lahore,Lahore,Ventilators,6,1,5
+"Punjab Institute of Cardiology, Lahore",Specialized,SHC&MED Hospitals,Lahore,Lahore,Ventilators,5,0,5
+"PKLI, Lahore",Specialized,SHC&MED Hospitals,Lahore,Lahore,Ventilators,8,6,2
+"Lady Willingdon Hospital, Lahore",Specialized,SHC&MED Hospitals,Lahore,Lahore,Ventilators,2,0,2
+Lady Aitchison Hospital Lahore,Specialized,SHC&MED Hospitals,Lahore,Lahore,Ventilators,2,0,2
+Government Teaching Hospital Shahdara Lahore,Non-Covid,SHC&MED Hospitals,Lahore,Lahore,Ventilators,0,0,0
+Govt. Mian Munshi DHQ-I Teaching Hospital Lahore,Non-Covid,SHC&MED Hospitals,Lahore,Lahore,Ventilators,0,0,0
+"Govt. Siad Mitha Teaching Hospital, Lahore.",Non-Covid,SHC&MED Hospitals,Lahore,Lahore,Ventilators,0,0,0
+Govt.Mozang Teaching Hospital Lahore.,Non-Covid,SHC&MED Hospitals,Lahore,Lahore,Ventilators,0,0,0
+"Punjab Dental Hospital, Lahore",Specialized,SHC&MED Hospitals,Lahore,Lahore,Ventilators,0,0,0
+"Punjab Institute of Mental Health, Lahore",Specialized,SHC&MED Hospitals,Lahore,Lahore,Ventilators,0,0,0
+"Camp Jail, Lahore",Field,SHC&MED Hospitals,Lahore,Lahore,Ventilators,0,0,0
+Expo Field Hospital Lahore,Field,SHC&MED Hospitals,Lahore,Lahore,Ventilators,0,0,0
+Civil Hospital Bahawalpur,General/Covid,SHC&MED Hospitals,Bahawalpur,Bahawalpur,Isolation wards / Rooms,110,12,98
+"Bahawal Victoria Hospital, Bahawalpur",Non-Covid,SHC&MED Hospitals,Bahawalpur,Bahawalpur,Isolation wards / Rooms,4,0,4
+"DHQ Teaching Hospital, DG Khan",General/Covid,SHC&MED Hospitals,DG Khan,Dera Ghazi Khan,Isolation wards / Rooms,13,0,13
+"Allied Hospital, Faisalabad",General/Covid,SHC&MED Hospitals,Faisalabad,Faisalabad,Isolation wards / Rooms,14,0,14
+DHQ Teaching Hospital Faisalabad,General/Covid,SHC&MED Hospitals,Faisalabad,Faisalabad,Isolation wards / Rooms,62,45,17
+"Govt. General Hospital Ghulam Muhammad Abad, Faisalabad",Non-Covid,SHC&MED Hospitals,Faisalabad,Faisalabad,Isolation wards / Rooms,121,44,77
+Children Hospital Faisalabad,Specialized,SHC&MED Hospitals,Faisalabad,Faisalabad,Isolation wards / Rooms,20,0,20
+"Faisalabad Institute of Cardiology, Faisalabad",Specialized,SHC&MED Hospitals,Faisalabad,Faisalabad,Isolation wards / Rooms,2,0,2
+DHQ/Teaching Hospital Gujranwala,General/Covid,SHC&MED Hospitals,Gujranwala,Gujranwala,Isolation wards / Rooms,100,44,56
+"Aziz Bhatti Shaheed Teaching Hospital, Gujrat",General/Covid,SHC&MED Hospitals,Gujrat,Gujrat,Isolation wards / Rooms,0,0,0
+"Nishtar Hospital, Multan",General/Covid,SHC&MED Hospitals,Multan,Multan,Isolation wards / Rooms,222,173,49
+Ch. Pervaiz Elahi Institute of Cardiology Multan.,Specialized,SHC&MED Hospitals,Multan,Multan,Isolation wards / Rooms,0,0,0
+Children's Hospital & The Institute of Child Health Multan,Specialized,SHC&MED Hospitals,Multan,Multan,Isolation wards / Rooms,10,2,8
+"Nishtar Institute of Dentistry, Multan",Specialized,SHC&MED Hospitals,Multan,Multan,Isolation wards / Rooms,0,0,0
+Syed Muhammad Hussain Government T.B. Sanatorium Samli Murree,Specialized,SHC&MED Hospitals,Murree,Rawalpindi,Isolation wards / Rooms,20,0,20
+"Recep Tayyab Erdegan Hospital, Muzaffargarh",General/Covid,SHC&MED Hospitals,Muzafargrah,Muzaffargarh,Isolation wards / Rooms,0,0,0
+"Benazir Bhutto Hospital, Rawalpindi",General/Covid,SHC&MED Hospitals,Rawalpindi,Rawalpindi,Isolation wards / Rooms,125,40,85
+"Holy Family Hospital, Rawalpindi",General/Covid,SHC&MED Hospitals,Rawalpindi,Rawalpindi,Isolation wards / Rooms,90,29,61
+"Rawal Institute of Urology, Rawalpindi",General/Covid,SHC&MED Hospitals,Rawalpindi,Rawalpindi,Isolation wards / Rooms,120,6,114
+"DHQ Teaching Hospital, Rawalpindi",Non-Covid,SHC&MED Hospitals,Rawalpindi,Rawalpindi,Isolation wards / Rooms,0,0,0
+Rawalpindi Institute of Cardiology,Specialized,SHC&MED Hospitals,Rawalpindi,Rawalpindi,Isolation wards / Rooms,7,0,7
+"Sheikh Zayed Hospital, Rahim Yar Khan.",General/Covid,SHC&MED Hospitals,RY Khan,Rahim Yar Khan,Isolation wards / Rooms,149,77,72
+"DHQ Hospital, Sahiwal",General/Covid,SHC&MED Hospitals,Sahiwal,Sahiwal,Isolation wards / Rooms,48,30,18
+"Govt. Haji Abdul Qayum Teaching Hospital, Sahiwal",Non-Covid,SHC&MED Hospitals,Sahiwal,Sahiwal,Isolation wards / Rooms,40,17,23
+"DHQ Teaching Hosptial, Sargodha",General/Covid,SHC&MED Hospitals,Sargodha,Sargodha,Isolation wards / Rooms,75,51,24
+"Allama Iqbal Memorial Teaching Hospital, Sialkot",General/Covid,SHC&MED Hospitals,Sialkot,Sialkot,Isolation wards / Rooms,0,0,0
+Govt Sardar Begum Teaching Hospital Sialkot,Non-Covid,SHC&MED Hospitals,Sialkot,Sialkot,Isolation wards / Rooms,0,0,0
+"Wazirabad Institute of Cardiology, Wazirabad",Specialized,SHC&MED Hospitals,Wazirabad,Gujranwala,Isolation wards / Rooms,0,0,0
+"GMC Field Hospital, Gujranwala",Field,SHC&MED Hospitals,Gujranwala,Gujranwala,Isolation wards / Rooms,0,0,0
+"Alkaram Marquee Hospital, Gujranwala",Field,SHC&MED Hospitals,Gujranwala,Gujranwala,Isolation wards / Rooms,0,0,0
+"Field Hospital, Gujrat",Field,SHC&MED Hospitals,Gujrat,Gujrat,Isolation wards / Rooms,0,0,0
+"Field Hospital, Sialkot",Field,SHC&MED Hospitals,Sialkot,Sialkot,Isolation wards / Rooms,0,0,0
+"Govt. Girls College Satellite Town, Gujranwala",Field,SHC&MED Hospitals,Gujranwala,Gujranwala,Isolation wards / Rooms,0,0,0
+"Social Security Hospital, Gujranwala",Field,SHC&MED Hospitals,Gujranwala,Gujranwala,Isolation wards / Rooms,0,0,0
+Sports Complex Rawalpindi,Field,SHC&MED Hospitals,Rawalpindi,Rawalpindi,Isolation wards / Rooms,0,0,0
+Civil Hospital Bahawalpur,General/Covid,SHC&MED Hospitals,Bahawalpur,Bahawalpur,HDUs,80,70,10
+"Bahawal Victoria Hospital, Bahawalpur",Non-Covid,SHC&MED Hospitals,Bahawalpur,Bahawalpur,HDUs,4,0,4
+"DHQ Teaching Hospital, DG Khan",General/Covid,SHC&MED Hospitals,DG Khan,Dera Ghazi Khan,HDUs,36,29,7
+"Allied Hospital, Faisalabad",General/Covid,SHC&MED Hospitals,Faisalabad,Faisalabad,HDUs,294,226,68
+DHQ Teaching Hospital Faisalabad,General/Covid,SHC&MED Hospitals,Faisalabad,Faisalabad,HDUs,64,41,23
+"Govt. General Hospital Ghulam Muhammad Abad, Faisalabad",Non-Covid,SHC&MED Hospitals,Faisalabad,Faisalabad,HDUs,24,16,8
+Children Hospital Faisalabad,Specialized,SHC&MED Hospitals,Faisalabad,Faisalabad,HDUs,0,0,0
+"Faisalabad Institute of Cardiology, Faisalabad",Specialized,SHC&MED Hospitals,Faisalabad,Faisalabad,HDUs,1,0,1
+DHQ/Teaching Hospital Gujranwala,General/Covid,SHC&MED Hospitals,Gujranwala,Gujranwala,HDUs,38,22,16
+"Aziz Bhatti Shaheed Teaching Hospital, Gujrat",General/Covid,SHC&MED Hospitals,Gujrat,Gujrat,HDUs,165,47,118
+"Nishtar Hospital, Multan",General/Covid,SHC&MED Hospitals,Multan,Multan,HDUs,8,8,0
+Ch. Pervaiz Elahi Institute of Cardiology Multan.,Specialized,SHC&MED Hospitals,Multan,Multan,HDUs,0,0,0
+Children's Hospital & The Institute of Child Health Multan,Specialized,SHC&MED Hospitals,Multan,Multan,HDUs,4,0,4
+"Nishtar Institute of Dentistry, Multan",Specialized,SHC&MED Hospitals,Multan,Multan,HDUs,0,0,0
+Syed Muhammad Hussain Government T.B. Sanatorium Samli Murree,Specialized,SHC&MED Hospitals,Murree,Rawalpindi,HDUs,4,0,4
+"Recep Tayyab Erdegan Hospital, Muzaffargarh",General/Covid,SHC&MED Hospitals,Muzafargrah,Muzaffargarh,HDUs,35,29,6
+"Benazir Bhutto Hospital, Rawalpindi",General/Covid,SHC&MED Hospitals,Rawalpindi,Rawalpindi,HDUs,20,20,0
+"Holy Family Hospital, Rawalpindi",General/Covid,SHC&MED Hospitals,Rawalpindi,Rawalpindi,HDUs,15,15,0
+"Rawal Institute of Urology, Rawalpindi",General/Covid,SHC&MED Hospitals,Rawalpindi,Rawalpindi,HDUs,201,48,153
+"DHQ Teaching Hospital, Rawalpindi",Non-Covid,SHC&MED Hospitals,Rawalpindi,Rawalpindi,HDUs,10,4,6
+Rawalpindi Institute of Cardiology,Specialized,SHC&MED Hospitals,Rawalpindi,Rawalpindi,HDUs,0,0,0
+"Sheikh Zayed Hospital, Rahim Yar Khan.",General/Covid,SHC&MED Hospitals,RY Khan,Rahim Yar Khan,HDUs,0,0,0
+"DHQ Hospital, Sahiwal",General/Covid,SHC&MED Hospitals,Sahiwal,Sahiwal,HDUs,5,5,0
+"Govt. Haji Abdul Qayum Teaching Hospital, Sahiwal",Non-Covid,SHC&MED Hospitals,Sahiwal,Sahiwal,HDUs,4,0,4
+"DHQ Teaching Hosptial, Sargodha",General/Covid,SHC&MED Hospitals,Sargodha,Sargodha,HDUs,10,10,0
+"Allama Iqbal Memorial Teaching Hospital, Sialkot",General/Covid,SHC&MED Hospitals,Sialkot,Sialkot,HDUs,74,22,52
+Govt Sardar Begum Teaching Hospital Sialkot,Non-Covid,SHC&MED Hospitals,Sialkot,Sialkot,HDUs,0,0,0
+"Wazirabad Institute of Cardiology, Wazirabad",Specialized,SHC&MED Hospitals,Wazirabad,Gujranwala,HDUs,0,0,0
+"GMC Field Hospital, Gujranwala",Field,SHC&MED Hospitals,Gujranwala,Gujranwala,HDUs,0,0,0
+"Alkaram Marquee Hospital, Gujranwala",Field,SHC&MED Hospitals,Gujranwala,Gujranwala,HDUs,0,0,0
+"Field Hospital, Gujrat",Field,SHC&MED Hospitals,Gujrat,Gujrat,HDUs,0,0,0
+"Field Hospital, Sialkot",Field,SHC&MED Hospitals,Sialkot,Sialkot,HDUs,0,0,0
+"Govt. Girls College Satellite Town, Gujranwala",Field,SHC&MED Hospitals,Gujranwala,Gujranwala,HDUs,0,0,0
+"Social Security Hospital, Gujranwala",Field,SHC&MED Hospitals,Gujranwala,Gujranwala,HDUs,0,0,0
+Sports Complex Rawalpindi,Field,SHC&MED Hospitals,Rawalpindi,Rawalpindi,HDUs,0,0,0
+Civil Hospital Bahawalpur,General/Covid,SHC&MED Hospitals,Bahawalpur,Bahawalpur,Ventilators,32,21,11
+"Bahawal Victoria Hospital, Bahawalpur",Non-Covid,SHC&MED Hospitals,Bahawalpur,Bahawalpur,Ventilators,14,0,14
+"DHQ Teaching Hospital, DG Khan",General/Covid,SHC&MED Hospitals,DG Khan,Dera Ghazi Khan,Ventilators,18,0,18
+"Allied Hospital, Faisalabad",General/Covid,SHC&MED Hospitals,Faisalabad,Faisalabad,Ventilators,31,8,23
+DHQ Teaching Hospital Faisalabad,General/Covid,SHC&MED Hospitals,Faisalabad,Faisalabad,Ventilators,7,2,5
+"Govt. General Hospital Ghulam Muhammad Abad, Faisalabad",Non-Covid,SHC&MED Hospitals,Faisalabad,Faisalabad,Ventilators,5,3,2
+Children Hospital Faisalabad,Specialized,SHC&MED Hospitals,Faisalabad,Faisalabad,Ventilators,4,0,4
+"Faisalabad Institute of Cardiology, Faisalabad",Specialized,SHC&MED Hospitals,Faisalabad,Faisalabad,Ventilators,1,0,1
+DHQ/Teaching Hospital Gujranwala,General/Covid,SHC&MED Hospitals,Gujranwala,Gujranwala,Ventilators,38,22,16
+"Aziz Bhatti Shaheed Teaching Hospital, Gujrat",General/Covid,SHC&MED Hospitals,Gujrat,Gujrat,Ventilators,16,0,16
+"Nishtar Hospital, Multan",General/Covid,SHC&MED Hospitals,Multan,Multan,Ventilators,101,79,22
+Ch. Pervaiz Elahi Institute of Cardiology Multan.,Specialized,SHC&MED Hospitals,Multan,Multan,Ventilators,0,0,0
+Children's Hospital & The Institute of Child Health Multan,Specialized,SHC&MED Hospitals,Multan,Multan,Ventilators,4,0,4
+"Nishtar Institute of Dentistry, Multan",Specialized,SHC&MED Hospitals,Multan,Multan,Ventilators,0,0,0
+Syed Muhammad Hussain Government T.B. Sanatorium Samli Murree,Specialized,SHC&MED Hospitals,Murree,Rawalpindi,Ventilators,0,0,0
+"Recep Tayyab Erdegan Hospital, Muzaffargarh",General/Covid,SHC&MED Hospitals,Muzafargrah,Muzaffargarh,Ventilators,12,6,6
+"Benazir Bhutto Hospital, Rawalpindi",General/Covid,SHC&MED Hospitals,Rawalpindi,Rawalpindi,Ventilators,20,11,9
+"Holy Family Hospital, Rawalpindi",General/Covid,SHC&MED Hospitals,Rawalpindi,Rawalpindi,Ventilators,15,2,13
+"Rawal Institute of Urology, Rawalpindi",General/Covid,SHC&MED Hospitals,Rawalpindi,Rawalpindi,Ventilators,25,3,22
+"DHQ Teaching Hospital, Rawalpindi",Non-Covid,SHC&MED Hospitals,Rawalpindi,Rawalpindi,Ventilators,4,0,4
+Rawalpindi Institute of Cardiology,Specialized,SHC&MED Hospitals,Rawalpindi,Rawalpindi,Ventilators,2,0,2
+"Sheikh Zayed Hospital, Rahim Yar Khan.",General/Covid,SHC&MED Hospitals,RY Khan,Rahim Yar Khan,Ventilators,13,10,3
+"DHQ Hospital, Sahiwal",General/Covid,SHC&MED Hospitals,Sahiwal,Sahiwal,Ventilators,12,0,12
+"Govt. Haji Abdul Qayum Teaching Hospital, Sahiwal",Non-Covid,SHC&MED Hospitals,Sahiwal,Sahiwal,Ventilators,2,0,2
+"DHQ Teaching Hosptial, Sargodha",General/Covid,SHC&MED Hospitals,Sargodha,Sargodha,Ventilators,15,11,4
+"Allama Iqbal Memorial Teaching Hospital, Sialkot",General/Covid,SHC&MED Hospitals,Sialkot,Sialkot,Ventilators,7,0,7
+Govt Sardar Begum Teaching Hospital Sialkot,Non-Covid,SHC&MED Hospitals,Sialkot,Sialkot,Ventilators,0,0,0
+"Wazirabad Institute of Cardiology, Wazirabad",Specialized,SHC&MED Hospitals,Wazirabad,Gujranwala,Ventilators,0,0,0
+"GMC Field Hospital, Gujranwala",Field,SHC&MED Hospitals,Gujranwala,Gujranwala,Ventilators,0,0,0
+"Alkaram Marquee Hospital, Gujranwala",Field,SHC&MED Hospitals,Gujranwala,Gujranwala,Ventilators,0,0,0
+"Field Hospital, Gujrat",Field,SHC&MED Hospitals,Gujrat,Gujrat,Ventilators,0,0,0
+"Field Hospital, Sialkot",Field,SHC&MED Hospitals,Sialkot,Sialkot,Ventilators,0,0,0
+"Govt. Girls College Satellite Town, Gujranwala",Field,SHC&MED Hospitals,Gujranwala,Gujranwala,Ventilators,0,0,0
+"Social Security Hospital, Gujranwala",Field,SHC&MED Hospitals,Gujranwala,Gujranwala,Ventilators,0,0,0
+Sports Complex Rawalpindi,Field,SHC&MED Hospitals,Rawalpindi,Rawalpindi,Ventilators,0,0,0
+"Begum Akhtar Rukhsana Memorial Trust Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,19,1,18
+"Avicenna Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,64,0,64
+Doctors Hospital & Medical Centre Lahore,Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,22,0,22
+"Ghurki Trust Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,8,1,7
+"Gulab Devi Chest Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,13,6,7
+"Farooq hospital, Westwood Society, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,9,3,6
+"Farooq Hospital, Allama Iqbal Town, Lahore (No Covid",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,0,0,0
+"Mid City Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,6,2,4
+"Surgimed Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,14,4,10
+"Arif Memorial Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,10,0,10
+"Ittefaq Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,32,15,17
+"Fatima Memorial Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,11,8,3
+"National Hospital & Medical Centre DHA, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,28,21,7
+"Lahore Care Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,15,3,12
+"University of Lahore Teaching Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,40,3,37
+"Masood Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,3,0,3
+"Sarwet Anwer Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,9,1,8
+"Mumtaz Bakhtawar Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,9,0,9
+"Hameed Latif Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,30,19,11
+"Family Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,0,0,0
+SKMH Lahore,Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,10,6,4
+"Shalimar Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,18,2,16
+Bahria International Hospital Lahore,Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,14,9,5
+"Adil Hospital DHA, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,24,3,21
+"Central Park Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,10,0,10
+Akram Medical Complex,Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,8,0,8
+Ihsan Mumtaz Hospital,Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,20,6,14
+"Niazi Hospital, Johar Town Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,19,1,18
+"Cavalry Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,3,1,2
+Hijaz Hospital,Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,14,0,14
+Suraiya Azeem Hospital Had windup covid setup.,Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,10,5,5
+Sharif Medical City,Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,8,0,8
+"Iqra Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,8,7,1
+"City Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,5,1,4
+"Horizon Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,11,1,10
+Evercare Hospital Lahore,Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,0,0,0
+Ch. Akram Memorial Teaching & Research Hospital,Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,50,4,46
+"Al Razi Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,6,0,6
+"Omar Hospital, Jail Road",Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,5,4,1
+Healith City Hospital Lahore,Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,10,2,8
+Mafaza-Tul-Hayat Hospital Lahore,Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,0,0,0
+Hameedah Memorial Hospital Lahore,Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,5,0,5
+Akhtar Saeed Trust Hospital,Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,0,0,0
+Hayat Memorial Teaching Hospital,Private,Private Hospitals,Lahore,Lahore,Isolation wards / Rooms,0,0,0
+"Begum Akhtar Rukhsana Memorial Trust Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,7,3,4
+"Avicenna Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,20,0,20
+Doctors Hospital & Medical Centre Lahore,Private,Private Hospitals,Lahore,Lahore,HDUs,41,19,22
+"Ghurki Trust Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,44,12,32
+"Gulab Devi Chest Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,49,16,33
+"Farooq hospital, Westwood Society, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,51,21,30
+"Farooq Hospital, Allama Iqbal Town, Lahore (No Covid",Private,Private Hospitals,Lahore,Lahore,HDUs,20,6,14
+"Mid City Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,8,2,6
+"Surgimed Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,6,0,6
+"Arif Memorial Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,36,0,36
+"Ittefaq Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,10,10,0
+"Fatima Memorial Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,29,4,25
+"National Hospital & Medical Centre DHA, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,12,6,6
+"Lahore Care Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,15,0,15
+"University of Lahore Teaching Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,34,8,26
+"Masood Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,7,0,7
+"Sarwet Anwer Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,17,0,17
+"Mumtaz Bakhtawar Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,3,0,3
+"Hameed Latif Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,17,6,11
+"Family Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,14,8,6
+SKMH Lahore,Private,Private Hospitals,Lahore,Lahore,HDUs,13,2,11
+"Shalimar Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,35,1,34
+Bahria International Hospital Lahore,Private,Private Hospitals,Lahore,Lahore,HDUs,9,7,2
+"Adil Hospital DHA, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,18,4,14
+"Central Park Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,35,7,28
+Akram Medical Complex,Private,Private Hospitals,Lahore,Lahore,HDUs,7,0,7
+Ihsan Mumtaz Hospital,Private,Private Hospitals,Lahore,Lahore,HDUs,20,4,16
+"Niazi Hospital, Johar Town Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,12,6,6
+"Cavalry Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,8,3,5
+Hijaz Hospital,Private,Private Hospitals,Lahore,Lahore,HDUs,3,0,3
+Suraiya Azeem Hospital Had windup covid setup.,Private,Private Hospitals,Lahore,Lahore,HDUs,0,0,0
+Sharif Medical City,Private,Private Hospitals,Lahore,Lahore,HDUs,7,4,3
+"Iqra Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,5,3,2
+"City Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,2,0,2
+"Horizon Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,6,1,5
+Evercare Hospital Lahore,Private,Private Hospitals,Lahore,Lahore,HDUs,11,5,6
+Ch. Akram Memorial Teaching & Research Hospital,Private,Private Hospitals,Lahore,Lahore,HDUs,32,3,29
+"Al Razi Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,HDUs,10,2,8
+"Omar Hospital, Jail Road",Private,Private Hospitals,Lahore,Lahore,HDUs,7,3,4
+Healith City Hospital Lahore,Private,Private Hospitals,Lahore,Lahore,HDUs,0,0,0
+Mafaza-Tul-Hayat Hospital Lahore,Private,Private Hospitals,Lahore,Lahore,HDUs,8,7,1
+Hameedah Memorial Hospital Lahore,Private,Private Hospitals,Lahore,Lahore,HDUs,5,0,5
+Akhtar Saeed Trust Hospital,Private,Private Hospitals,Lahore,Lahore,HDUs,50,0,50
+Hayat Memorial Teaching Hospital,Private,Private Hospitals,Lahore,Lahore,HDUs,20,0,20
+"Begum Akhtar Rukhsana Memorial Trust Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,5,0,5
+"Avicenna Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,0,0,0
+Doctors Hospital & Medical Centre Lahore,Private,Private Hospitals,Lahore,Lahore,Ventilators,7,2,5
+"Ghurki Trust Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,5,2,3
+"Gulab Devi Chest Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,5,1,4
+"Farooq hospital, Westwood Society, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,14,3,11
+"Farooq Hospital, Allama Iqbal Town, Lahore (No Covid",Private,Private Hospitals,Lahore,Lahore,Ventilators,5,0,5
+"Mid City Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,2,1,1
+"Surgimed Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,6,0,6
+"Arif Memorial Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,5,0,5
+"Ittefaq Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,8,3,5
+"Fatima Memorial Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,4,0,4
+"National Hospital & Medical Centre DHA, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,12,6,6
+"Lahore Care Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,6,0,6
+"University of Lahore Teaching Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,8,2,6
+"Masood Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,1,0,1
+"Sarwet Anwer Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,3,0,3
+"Mumtaz Bakhtawar Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,0,0,0
+"Hameed Latif Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,5,0,5
+"Family Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,1,0,1
+SKMH Lahore,Private,Private Hospitals,Lahore,Lahore,Ventilators,9,0,9
+"Shalimar Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,6,0,6
+Bahria International Hospital Lahore,Private,Private Hospitals,Lahore,Lahore,Ventilators,9,7,2
+"Adil Hospital DHA, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,5,1,4
+"Central Park Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,5,3,2
+Akram Medical Complex,Private,Private Hospitals,Lahore,Lahore,Ventilators,1,0,1
+Ihsan Mumtaz Hospital,Private,Private Hospitals,Lahore,Lahore,Ventilators,9,0,9
+"Niazi Hospital, Johar Town Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,1,1,0
+"Cavalry Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,1,1,0
+Hijaz Hospital,Private,Private Hospitals,Lahore,Lahore,Ventilators,2,0,2
+Suraiya Azeem Hospital Had windup covid setup.,Private,Private Hospitals,Lahore,Lahore,Ventilators,0,0,0
+Sharif Medical City,Private,Private Hospitals,Lahore,Lahore,Ventilators,5,0,5
+"Iqra Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,2,0,2
+"City Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,1,0,1
+"Horizon Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,2,0,2
+Evercare Hospital Lahore,Private,Private Hospitals,Lahore,Lahore,Ventilators,10,1,9
+Ch. Akram Memorial Teaching & Research Hospital,Private,Private Hospitals,Lahore,Lahore,Ventilators,0,0,0
+"Al Razi Hospital, Lahore",Private,Private Hospitals,Lahore,Lahore,Ventilators,5,0,5
+"Omar Hospital, Jail Road",Private,Private Hospitals,Lahore,Lahore,Ventilators,2,0,2
+Healith City Hospital Lahore,Private,Private Hospitals,Lahore,Lahore,Ventilators,0,0,0
+Mafaza-Tul-Hayat Hospital Lahore,Private,Private Hospitals,Lahore,Lahore,Ventilators,0,0,0
+Hameedah Memorial Hospital Lahore,Private,Private Hospitals,Lahore,Lahore,Ventilators,0,0,0
+Akhtar Saeed Trust Hospital,Private,Private Hospitals,Lahore,Lahore,Ventilators,2,0,2
+Hayat Memorial Teaching Hospital,Private,Private Hospitals,Lahore,Lahore,Ventilators,2,0,2
+"Madina Teaching Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,Isolation wards / Rooms,21,2,19
+"ABWA Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,Isolation wards / Rooms,100,10,90
+"Mujahid Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,Isolation wards / Rooms,12,7,5
+"Faysal Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,Isolation wards / Rooms,6,6,0
+"Aziz Fatima Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,Isolation wards / Rooms,20,0,20
+"Hilal-e-Ahmar Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,Isolation wards / Rooms,25,0,25
+"Mian Muhammad Trust Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,Isolation wards / Rooms,5,0,5
+"Independent University Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,Isolation wards / Rooms,42,0,42
+"Surriya Majeed Trust Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,Isolation wards / Rooms,7,0,7
+"National Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,Isolation wards / Rooms,10,0,10
+Faislabad Internation Hospital Faisalabad,Private,Private Hospitals,Faisalabad,Faisalabad,Isolation wards / Rooms,29,12,17
+"Rabia Trust Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,Isolation wards / Rooms,15,1,14
+"Shifa International Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,Isolation wards / Rooms,2,2,0
+"Allama Iqbal Memorial Trust Hospital, Gujranwala",Private,Private Hospitals,Gujranwala,Gujranwala,Isolation wards / Rooms,7,0,7
+"Medicare International Hospital, Gujranwala",Private,Private Hospitals,Gujranwala,Gujranwala,Isolation wards / Rooms,0,0,0
+"Jinnah Hospital, Gujranwala",Private,Private Hospitals,Gujranwala,Gujranwala,Isolation wards / Rooms,10,0,10
+"Winner HealthCare Hospital, Gujranwala",Private,Private Hospitals,Gujranwala,Gujranwala,Isolation wards / Rooms,30,10,20
+Cheema Heart Complex & General Hospital,Private,Private Hospitals,Gujranwala,Gujranwala,Isolation wards / Rooms,7,2,5
+"Doctors Hospital, Gujrat",Private,Private Hospitals,Gujrat,Gujrat,Isolation wards / Rooms,20,5,15
+Ali Ahmad Hospital Toba Road,Private,Private Hospitals,Jhang,Jhang,Isolation wards / Rooms,20,3,17
+"Pak Red Crescent Hospital, Kasur",Private,Private Hospitals,Kasur,Kasur,Isolation wards / Rooms,90,0,90
+"Shahida Islam Medical Complex , Lodhran",Private,Private Hospitals,Lodhran,Lodhran,Isolation wards / Rooms,8,0,8
+"City Hospital, Jail Road M.B Din",Private,Private Hospitals,M. B Din,Mandi Bahauddin,Isolation wards / Rooms,3,0,3
+"Ibn e Sina Hospital, Multan",Private,Private Hospitals,Multan,Multan,Isolation wards / Rooms,10,0,10
+"Bakhtawar Amin Trust Hospital, Multan",Private,Private Hospitals,Multan,Multan,Isolation wards / Rooms,10,0,10
+"Medicare Hospital, Multan",Private,Private Hospitals,Multan,Multan,Isolation wards / Rooms,9,0,9
+"Khursheed Rafiq Hospital, Multan",Private,Private Hospitals,Multan,Multan,Isolation wards / Rooms,2,0,2
+"Laeeq Rafique Hospital, Multan",Private,Private Hospitals,Multan,Multan,Isolation wards / Rooms,6,0,6
+"South Punjab Hospital, Multan",Private,Private Hospitals,Multan,Multan,Isolation wards / Rooms,8,0,8
+"City Hospital, Multan",Private,Private Hospitals,Multan,Multan,Isolation wards / Rooms,4,0,4
+"Azeem Hospital, Multan",Private,Private Hospitals,Multan,Multan,Isolation wards / Rooms,4,0,4
+"Sughra Shafi Medical Complex, Narowal",Private,Private Hospitals,Narowal,Narowal,Isolation wards / Rooms,10,5,5
+"Begum Akhtar Rukhsana Memorial Trust Hospital, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,Isolation wards / Rooms,10,0,10
+"Hearts International, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,Isolation wards / Rooms,1,1,0
+"Watim General Hospital, Rawat, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,Isolation wards / Rooms,24,0,24
+"Bilal Hospital, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,Isolation wards / Rooms,15,5,10
+"Christian Hospital, Taxilla, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,Isolation wards / Rooms,25,3,22
+"Red Crescent Corona Care Hospital, 5th Rd, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,Isolation wards / Rooms,40,0,40
+"Fauji Foundation Hospital, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,Isolation wards / Rooms,40,7,33
+"Attock Hospital, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,Isolation wards / Rooms,4,0,4
+"Reliance Hospital, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,Isolation wards / Rooms,13,5,8
+Rahim Yar Khan Hospital Pvt. Ltd.,Private,Private Hospitals,Rahim Yar Kh,Rahim Yar Khan,Isolation wards / Rooms,21,5,16
+"Central Hospital, Sargodha",Private,Private Hospitals,Sargodha,Sargodha,Isolation wards / Rooms,8,6,2
+"Doctors Trust Teaching Hospital, Sargodha",Private,Private Hospitals,Sargodha,Sargodha,Isolation wards / Rooms,30,1,29
+"Ashraf Medical Centre, Sargodha",Private,Private Hospitals,Sargodha,Sargodha,Isolation wards / Rooms,12,8,4
+"Mubarak Medical Complex, Sargodha",Private,Private Hospitals,Sargodha,Sargodha,Isolation wards / Rooms,9,0,9
+"Niazi Welfare Foundation Teaching Hospital, Sargodha",Private,Private Hospitals,Sargodha,Sargodha,Isolation wards / Rooms,80,0,80
+Riaz Hospital 49 Tail PAF Road,Private,Private Hospitals,Sargodha,Sargodha,Isolation wards / Rooms,0,0,0
+"Fazle-Omar Hospital, Rabwa Chiniot",Private,Private Hospitals,Chiniot,Chiniot,Isolation wards / Rooms,12,5,7
+"Imran Idrees Teaching Hospital, Sialkot",Private,Private Hospitals,Sialkot,Sialkot,Isolation wards / Rooms,12,5,7
+Islam Teaching Hospital,Private,Private Hospitals,Sialkot,Sialkot,Isolation wards / Rooms,50,0,50
+Sialkot Medical Complex,Private,Private Hospitals,Sialkot,Sialkot,Isolation wards / Rooms,5,0,5
+Siddiquie Hospital Sheikhupura,Private,Private Hospitals,Sheikhupura,Sheikhupura,Isolation wards / Rooms,8,1,7
+"Kishwar Fazal Teaching Hospital, Sheikhupura",Private,Private Hospitals,Sheikhupura,Sheikhupura,Isolation wards / Rooms,5,0,5
+"Madina Teaching Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,HDUs,15,0,15
+"ABWA Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,HDUs,75,7,68
+"Mujahid Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,HDUs,3,0,3
+"Faysal Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,HDUs,20,19,1
+"Aziz Fatima Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,HDUs,13,5,8
+"Hilal-e-Ahmar Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,HDUs,8,0,8
+"Mian Muhammad Trust Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,HDUs,10,0,10
+"Independent University Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,HDUs,10,4,6
+"Surriya Majeed Trust Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,HDUs,0,0,0
+"National Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,HDUs,0,0,0
+Faislabad Internation Hospital Faisalabad,Private,Private Hospitals,Faisalabad,Faisalabad,HDUs,13,1,12
+"Rabia Trust Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,HDUs,7,3,4
+"Shifa International Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,HDUs,10,5,5
+"Allama Iqbal Memorial Trust Hospital, Gujranwala",Private,Private Hospitals,Gujranwala,Gujranwala,HDUs,9,0,9
+"Medicare International Hospital, Gujranwala",Private,Private Hospitals,Gujranwala,Gujranwala,HDUs,11,3,8
+"Jinnah Hospital, Gujranwala",Private,Private Hospitals,Gujranwala,Gujranwala,HDUs,12,0,12
+"Winner HealthCare Hospital, Gujranwala",Private,Private Hospitals,Gujranwala,Gujranwala,HDUs,20,0,20
+Cheema Heart Complex & General Hospital,Private,Private Hospitals,Gujranwala,Gujranwala,HDUs,5,5,0
+"Doctors Hospital, Gujrat",Private,Private Hospitals,Gujrat,Gujrat,HDUs,13,3,10
+Ali Ahmad Hospital Toba Road,Private,Private Hospitals,Jhang,Jhang,HDUs,0,0,0
+"Pak Red Crescent Hospital, Kasur",Private,Private Hospitals,Kasur,Kasur,HDUs,12,0,12
+"Shahida Islam Medical Complex , Lodhran",Private,Private Hospitals,Lodhran,Lodhran,HDUs,15,0,15
+"City Hospital, Jail Road M.B Din",Private,Private Hospitals,M. B Din,Mandi Bahauddin,HDUs,0,0,0
+"Ibn e Sina Hospital, Multan",Private,Private Hospitals,Multan,Multan,HDUs,5,0,5
+"Bakhtawar Amin Trust Hospital, Multan",Private,Private Hospitals,Multan,Multan,HDUs,14,10,4
+"Medicare Hospital, Multan",Private,Private Hospitals,Multan,Multan,HDUs,4,0,4
+"Khursheed Rafiq Hospital, Multan",Private,Private Hospitals,Multan,Multan,HDUs,1,0,1
+"Laeeq Rafique Hospital, Multan",Private,Private Hospitals,Multan,Multan,HDUs,2,0,2
+"South Punjab Hospital, Multan",Private,Private Hospitals,Multan,Multan,HDUs,10,10,0
+"City Hospital, Multan",Private,Private Hospitals,Multan,Multan,HDUs,4,0,4
+"Azeem Hospital, Multan",Private,Private Hospitals,Multan,Multan,HDUs,0,0,0
+"Sughra Shafi Medical Complex, Narowal",Private,Private Hospitals,Narowal,Narowal,HDUs,10,3,7
+"Begum Akhtar Rukhsana Memorial Trust Hospital, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,HDUs,10,5,5
+"Hearts International, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,HDUs,6,3,3
+"Watim General Hospital, Rawat, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,HDUs,6,0,6
+"Bilal Hospital, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,HDUs,4,0,4
+"Christian Hospital, Taxilla, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,HDUs,0,0,0
+"Red Crescent Corona Care Hospital, 5th Rd, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,HDUs,9,0,9
+"Fauji Foundation Hospital, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,HDUs,26,4,22
+"Attock Hospital, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,HDUs,2,0,2
+"Reliance Hospital, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,HDUs,10,0,10
+Rahim Yar Khan Hospital Pvt. Ltd.,Private,Private Hospitals,Rahim Yar Kh,Rahim Yar Khan,HDUs,5,1,4
+"Central Hospital, Sargodha",Private,Private Hospitals,Sargodha,Sargodha,HDUs,5,0,5
+"Doctors Trust Teaching Hospital, Sargodha",Private,Private Hospitals,Sargodha,Sargodha,HDUs,6,3,3
+"Ashraf Medical Centre, Sargodha",Private,Private Hospitals,Sargodha,Sargodha,HDUs,3,0,3
+"Mubarak Medical Complex, Sargodha",Private,Private Hospitals,Sargodha,Sargodha,HDUs,4,0,4
+"Niazi Welfare Foundation Teaching Hospital, Sargodha",Private,Private Hospitals,Sargodha,Sargodha,HDUs,0,0,0
+Riaz Hospital 49 Tail PAF Road,Private,Private Hospitals,Sargodha,Sargodha,HDUs,0,0,0
+"Fazle-Omar Hospital, Rabwa Chiniot",Private,Private Hospitals,Chiniot,Chiniot,HDUs,14,9,5
+"Imran Idrees Teaching Hospital, Sialkot",Private,Private Hospitals,Sialkot,Sialkot,HDUs,21,8,13
+Islam Teaching Hospital,Private,Private Hospitals,Sialkot,Sialkot,HDUs,1,0,1
+Sialkot Medical Complex,Private,Private Hospitals,Sialkot,Sialkot,HDUs,0,0,0
+Siddiquie Hospital Sheikhupura,Private,Private Hospitals,Sheikhupura,Sheikhupura,HDUs,3,0,3
+"Kishwar Fazal Teaching Hospital, Sheikhupura",Private,Private Hospitals,Sheikhupura,Sheikhupura,HDUs,15,0,15
+"Madina Teaching Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,Ventilators,4,0,4
+"ABWA Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,Ventilators,6,1,5
+"Mujahid Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,Ventilators,3,0,3
+"Faysal Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,Ventilators,4,1,3
+"Aziz Fatima Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,Ventilators,3,0,3
+"Hilal-e-Ahmar Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,Ventilators,3,0,3
+"Mian Muhammad Trust Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,Ventilators,0,0,0
+"Independent University Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,Ventilators,0,0,0
+"Surriya Majeed Trust Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,Ventilators,0,0,0
+"National Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,Ventilators,1,0,1
+Faislabad Internation Hospital Faisalabad,Private,Private Hospitals,Faisalabad,Faisalabad,Ventilators,5,1,4
+"Rabia Trust Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,Ventilators,0,0,0
+"Shifa International Hospital, Faisalabad",Private,Private Hospitals,Faisalabad,Faisalabad,Ventilators,1,0,1
+"Allama Iqbal Memorial Trust Hospital, Gujranwala",Private,Private Hospitals,Gujranwala,Gujranwala,Ventilators,2,0,2
+"Medicare International Hospital, Gujranwala",Private,Private Hospitals,Gujranwala,Gujranwala,Ventilators,3,0,3
+"Jinnah Hospital, Gujranwala",Private,Private Hospitals,Gujranwala,Gujranwala,Ventilators,1,0,1
+"Winner HealthCare Hospital, Gujranwala",Private,Private Hospitals,Gujranwala,Gujranwala,Ventilators,0,0,0
+Cheema Heart Complex & General Hospital,Private,Private Hospitals,Gujranwala,Gujranwala,Ventilators,2,1,1
+"Doctors Hospital, Gujrat",Private,Private Hospitals,Gujrat,Gujrat,Ventilators,8,0,8
+Ali Ahmad Hospital Toba Road,Private,Private Hospitals,Jhang,Jhang,Ventilators,0,0,0
+"Pak Red Crescent Hospital, Kasur",Private,Private Hospitals,Kasur,Kasur,Ventilators,2,0,2
+"Shahida Islam Medical Complex , Lodhran",Private,Private Hospitals,Lodhran,Lodhran,Ventilators,2,0,2
+"City Hospital, Jail Road M.B Din",Private,Private Hospitals,M. B Din,Mandi Bahauddin,Ventilators,0,0,0
+"Ibn e Sina Hospital, Multan",Private,Private Hospitals,Multan,Multan,Ventilators,1,0,1
+"Bakhtawar Amin Trust Hospital, Multan",Private,Private Hospitals,Multan,Multan,Ventilators,4,4,0
+"Medicare Hospital, Multan",Private,Private Hospitals,Multan,Multan,Ventilators,2,0,2
+"Khursheed Rafiq Hospital, Multan",Private,Private Hospitals,Multan,Multan,Ventilators,2,0,2
+"Laeeq Rafique Hospital, Multan",Private,Private Hospitals,Multan,Multan,Ventilators,0,0,0
+"South Punjab Hospital, Multan",Private,Private Hospitals,Multan,Multan,Ventilators,1,0,1
+"City Hospital, Multan",Private,Private Hospitals,Multan,Multan,Ventilators,0,0,0
+"Azeem Hospital, Multan",Private,Private Hospitals,Multan,Multan,Ventilators,0,0,0
+"Sughra Shafi Medical Complex, Narowal",Private,Private Hospitals,Narowal,Narowal,Ventilators,5,0,5
+"Begum Akhtar Rukhsana Memorial Trust Hospital, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,Ventilators,3,0,3
+"Hearts International, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,Ventilators,2,1,1
+"Watim General Hospital, Rawat, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,Ventilators,3,0,3
+"Bilal Hospital, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,Ventilators,2,0,2
+"Christian Hospital, Taxilla, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,Ventilators,0,0,0
+"Red Crescent Corona Care Hospital, 5th Rd, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,Ventilators,10,0,10
+"Fauji Foundation Hospital, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,Ventilators,4,0,4
+"Attock Hospital, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,Ventilators,0,0,0
+"Reliance Hospital, Rawalpindi",Private,Private Hospitals,Rawalpindi,Rawalpindi,Ventilators,4,0,4
+Rahim Yar Khan Hospital Pvt. Ltd.,Private,Private Hospitals,Rahim Yar Kh,Rahim Yar Khan,Ventilators,1,0,1
+"Central Hospital, Sargodha",Private,Private Hospitals,Sargodha,Sargodha,Ventilators,5,0,5
+"Doctors Trust Teaching Hospital, Sargodha",Private,Private Hospitals,Sargodha,Sargodha,Ventilators,4,0,4
+"Ashraf Medical Centre, Sargodha",Private,Private Hospitals,Sargodha,Sargodha,Ventilators,2,0,2
+"Mubarak Medical Complex, Sargodha",Private,Private Hospitals,Sargodha,Sargodha,Ventilators,2,0,2
+"Niazi Welfare Foundation Teaching Hospital, Sargodha",Private,Private Hospitals,Sargodha,Sargodha,Ventilators,0,0,0
+Riaz Hospital 49 Tail PAF Road,Private,Private Hospitals,Sargodha,Sargodha,Ventilators,0,0,0
+"Fazle-Omar Hospital, Rabwa Chiniot",Private,Private Hospitals,Chiniot,Chiniot,Ventilators,2,1,1
+"Imran Idrees Teaching Hospital, Sialkot",Private,Private Hospitals,Sialkot,Sialkot,Ventilators,9,1,8
+Islam Teaching Hospital,Private,Private Hospitals,Sialkot,Sialkot,Ventilators,1,0,1
+Sialkot Medical Complex,Private,Private Hospitals,Sialkot,Sialkot,Ventilators,0,0,0
+Siddiquie Hospital Sheikhupura,Private,Private Hospitals,Sheikhupura,Sheikhupura,Ventilators,0,0,0
+"Kishwar Fazal Teaching Hospital, Sheikhupura",Private,Private Hospitals,Sheikhupura,Sheikhupura,Ventilators,5,0,5
+"25-Bedded Hospital Lal Quarter Samanabad Lahore (THQ Level), Lahore City, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,Isolation wards / Rooms,0,0,0
+"60-Bedded Police Hospital Police Line Qila Gujar Singh, Lahore City, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,Isolation wards / Rooms,15,0,15
+"Ghaziabad Hospital (THQ Level) lahore, Lahore Cantt, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,Isolation wards / Rooms,0,0,0
+"Government Hospital Shahdara Town (THQ Level) LHR, Lahore City, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,Isolation wards / Rooms,0,0,0
+"Government Mian Meer Hospital (THQ Level) , Lahore, Lahore Cantt, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,Isolation wards / Rooms,6,0,6
+"Govt. Mutahida Welfare Hospital, THQ (Level), Lahore City, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,Isolation wards / Rooms,0,0,0
+"Rana Abdul Raheem Memorial Hospital (Sodiwal) THQ Level, Lahore City, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,Isolation wards / Rooms,0,0,0
+"Tehsil Headquarter Hospital Kahna nu , Raiwind, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,Isolation wards / Rooms,0,0,0
+"Tehsil Headquarter Hospital Lidhar Badian, Lahore Cantt,, Lahore Cantt, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,Isolation wards / Rooms,0,0,0
+"Tehsil Headquarter Hospital Manawa, Lahore Cantt,, Lahore City, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,Isolation wards / Rooms,0,0,0
+"Tehsil Headquarter Hospital Sabzazar, Lahore City , Lahore City, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,Isolation wards / Rooms,0,0,0
+"Tehsil Headquarter Hospital, Raiwind, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,Isolation wards / Rooms,0,0,0
+"25-Bedded Hospital Lal Quarter Samanabad Lahore (THQ Level), Lahore City, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,HDUs,0,0,0
+"60-Bedded Police Hospital Police Line Qila Gujar Singh, Lahore City, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,HDUs,0,0,0
+"Ghaziabad Hospital (THQ Level) lahore, Lahore Cantt, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,HDUs,0,0,0
+"Government Hospital Shahdara Town (THQ Level) LHR, Lahore City, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,HDUs,0,0,0
+"Government Mian Meer Hospital (THQ Level) , Lahore, Lahore Cantt, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,HDUs,0,0,0
+"Govt. Mutahida Welfare Hospital, THQ (Level), Lahore City, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,HDUs,0,0,0
+"Rana Abdul Raheem Memorial Hospital (Sodiwal) THQ Level, Lahore City, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,HDUs,0,0,0
+"Tehsil Headquarter Hospital Kahna nu , Raiwind, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,HDUs,0,0,0
+"Tehsil Headquarter Hospital Lidhar Badian, Lahore Cantt,, Lahore Cantt, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,HDUs,0,0,0
+"Tehsil Headquarter Hospital Manawa, Lahore Cantt,, Lahore City, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,HDUs,0,0,0
+"Tehsil Headquarter Hospital Sabzazar, Lahore City , Lahore City, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Raiwind, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,HDUs,0,0,0
+"25-Bedded Hospital Lal Quarter Samanabad Lahore (THQ Level), Lahore City, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,Ventilators,0,0,0
+"60-Bedded Police Hospital Police Line Qila Gujar Singh, Lahore City, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,Ventilators,2,0,2
+"Ghaziabad Hospital (THQ Level) lahore, Lahore Cantt, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,Ventilators,0,0,0
+"Government Hospital Shahdara Town (THQ Level) LHR, Lahore City, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,Ventilators,0,0,0
+"Government Mian Meer Hospital (THQ Level) , Lahore, Lahore Cantt, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,Ventilators,0,0,0
+"Govt. Mutahida Welfare Hospital, THQ (Level), Lahore City, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,Ventilators,0,0,0
+"Rana Abdul Raheem Memorial Hospital (Sodiwal) THQ Level, Lahore City, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,Ventilators,0,0,0
+"Tehsil Headquarter Hospital Kahna nu , Raiwind, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,Ventilators,0,0,0
+"Tehsil Headquarter Hospital Lidhar Badian, Lahore Cantt,, Lahore Cantt, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,Ventilators,0,0,0
+"Tehsil Headquarter Hospital Manawa, Lahore Cantt,, Lahore City, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,Ventilators,0,0,0
+"Tehsil Headquarter Hospital Sabzazar, Lahore City , Lahore City, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Raiwind, Lahore",THQ,P&SHD Hospitals,Lahore,Lahore,Ventilators,0,0,0
+"Isfandyar Bukhari District Hospital, Attock",DHQ,P&SHD Hospitals,Attock,Attock,Isolation wards / Rooms,80,9,71
+"Tehsil Headquarter Hospital Hazro, Hazro, Attock",THQ,P&SHD Hospitals,Attock,Attock,Isolation wards / Rooms,36,0,36
+"Tehsil Headquarter Hospital, Fateh Jang, Attock",THQ,P&SHD Hospitals,Attock,Attock,Isolation wards / Rooms,2,0,2
+"Tehsil Headquarter Hospital, Hassanabdal, Attock",THQ,P&SHD Hospitals,Attock,Attock,Isolation wards / Rooms,20,0,20
+"Tehsil Headquarter Hospital, Jand, Attock",THQ,P&SHD Hospitals,Attock,Attock,Isolation wards / Rooms,27,0,27
+"Tehsil Headquarter Hospital, Pindi Gheb, Attock",THQ,P&SHD Hospitals,Attock,Attock,Isolation wards / Rooms,14,0,14
+"Tehsil Headquarter Hospital, Chishtian, Bahawalnagar",THQ,P&SHD Hospitals,Bahawalnagar,Bahawalnagar,Isolation wards / Rooms,16,0,16
+"Tehsil Headquarter Hospital, Fortabbas, Bahawalnagar",THQ,P&SHD Hospitals,Bahawalnagar,Bahawalnagar,Isolation wards / Rooms,20,0,20
+"Tehsil Headquarter Hospital, Haroonabad, Bahawalnagar",THQ,P&SHD Hospitals,Bahawalnagar,Bahawalnagar,Isolation wards / Rooms,12,0,12
+"Tehsil Headquarter Hospital, Minchanabad, Bahawalnagar",THQ,P&SHD Hospitals,Bahawalnagar,Bahawalnagar,Isolation wards / Rooms,11,0,11
+"Tehsil Head Quarter Hospital Yazman, Yazman, Bahawalpur",THQ,P&SHD Hospitals,Bahawalpur,Bahawalpur,Isolation wards / Rooms,10,0,10
+"Tehsil Headquarter Hospital, Ahmedpur East, Bahawalpur",THQ,P&SHD Hospitals,Bahawalpur,Bahawalpur,Isolation wards / Rooms,16,0,16
+"Tehsil Headquarter Hospital, Hasilpur, Bahawalpur",THQ,P&SHD Hospitals,Bahawalpur,Bahawalpur,Isolation wards / Rooms,8,0,8
+"Tehsil Headquarter Hospital, Khairpur Tamewali, Bahawalpur",THQ,P&SHD Hospitals,Bahawalpur,Bahawalpur,Isolation wards / Rooms,2,0,2
+"District Headquarter Hospital, Bahawalnagar",DHQ,P&SHD Hospitals,Bahwalnagar,Bahawalnagar,Isolation wards / Rooms,0,0,0
+"District Headquarter Hospital, Bhakkar",DHQ,P&SHD Hospitals,Bhakkar,Bhakkar,Isolation wards / Rooms,68,37,31
+"Tehsil Headquarter Hospital, Darya Khan, Bhakkar",THQ,P&SHD Hospitals,Bhakkar,Bhakkar,Isolation wards / Rooms,20,2,18
+"Tehsil Headquarter Hospital, Kallurkot, Bhakkar",THQ,P&SHD Hospitals,Bhakkar,Bhakkar,Isolation wards / Rooms,15,2,13
+"Tehsil Headquarter Hospital, Mankera, Bhakkar",THQ,P&SHD Hospitals,Bhakkar,Bhakkar,Isolation wards / Rooms,4,0,4
+"District Headquarter Hospital, Chakwal",DHQ,P&SHD Hospitals,Chakwal,Chakwal,Isolation wards / Rooms,65,0,65
+"Government City Hospital, Talagang, Chakwal",THQ,P&SHD Hospitals,Chakwal,Chakwal,Isolation wards / Rooms,16,0,16
+"Tehsil Headquarter Hospital , Talagang, Chakwal",THQ,P&SHD Hospitals,Chakwal,Chakwal,Isolation wards / Rooms,10,0,10
+"Tehsil Headquarter Hospital, Choa Saidan Shah, Chakwal",THQ,P&SHD Hospitals,Chakwal,Chakwal,Isolation wards / Rooms,4,0,4
+"Trauma Center-Tehsil Headquarter Hospital , Kallar Kahar, Chakwal",THQ,P&SHD Hospitals,Chakwal,Chakwal,Isolation wards / Rooms,15,0,15
+"District Headquarter Hospital, Chiniot",DHQ,P&SHD Hospitals,Chiniot,Chiniot,Isolation wards / Rooms,19,14,5
+"Tehsil Headquarter Hospital, Bhowana, Chiniot",THQ,P&SHD Hospitals,Chiniot,Chiniot,Isolation wards / Rooms,8,0,8
+"Tehsil Headquarter Hospital, Lalian, Chiniot",THQ,P&SHD Hospitals,Chiniot,Chiniot,Isolation wards / Rooms,15,0,15
+"Tehsil Headquarter Hospital, Taunsa Sharif, Taunsa Sharif, Dera Ghazi Khan",THQ,P&SHD Hospitals,Dera Ghazi Khan,Dera Ghazi Khan,Isolation wards / Rooms,12,0,12
+"Tehsil Headquarter Level Hospital, Kot Chutta, Kot Chutta, Dera Ghazi Khan",THQ,P&SHD Hospitals,Dera Ghazi Khan,Dera Ghazi Khan,Isolation wards / Rooms,4,0,4
+"Government General Hospital 224/RB, Faisalabad City, Faisalabad",THQ,P&SHD Hospitals,Faisalabad,Faisalabad,Isolation wards / Rooms,0,0,0
+"Tehsil Headquarter Govt. General Hospital Samanabad, Faisalabad City, Faisalabad",THQ,P&SHD Hospitals,Faisalabad,Faisalabad,Isolation wards / Rooms,6,0,6
+"Tehsil Headquarter Hospital , Jaranwala, Faisalabad",THQ,P&SHD Hospitals,Faisalabad,Faisalabad,Isolation wards / Rooms,13,0,13
+"Tehsil Headquarter Hospital , Samundri, Faisalabad",THQ,P&SHD Hospitals,Faisalabad,Faisalabad,Isolation wards / Rooms,10,0,10
+"Tehsil Headquarter Hospital , Tandlianwala, Faisalabad",THQ,P&SHD Hospitals,Faisalabad,Faisalabad,Isolation wards / Rooms,3,0,3
+"Tehsil Headquarter Hospital, Chak Jhumra, Faisalabad",THQ,P&SHD Hospitals,Faisalabad,Faisalabad,Isolation wards / Rooms,12,0,12
+"Tehsil Headquarter Hospital Wazirabad, Wazirabad, Gujranwala",THQ,P&SHD Hospitals,Gujranwala,Gujranwala,Isolation wards / Rooms,3,0,3
+"Tehsil Headquarter Hospital, Kamoke, Gujranwala",THQ,P&SHD Hospitals,Gujranwala,Gujranwala,Isolation wards / Rooms,12,4,8
+"Tehsil Headquarter Hospital, Nowshera Virkan, Gujranwala",THQ,P&SHD Hospitals,Gujranwala,Gujranwala,Isolation wards / Rooms,20,0,20
+"Tehsil Headquarter Hospital, Kharian, Gujrat",THQ,P&SHD Hospitals,Gujrat,Gujrat,Isolation wards / Rooms,10,0,10
+"Tehsil Headquarter Hospital, Sarai Alamgir, Gujrat",THQ,P&SHD Hospitals,Gujrat,Gujrat,Isolation wards / Rooms,20,0,20
+"Tehsil Headquarter Level Hospital / Government Maternity Hospital, Lala Musa, Kharian, Gujrat",THQ,P&SHD Hospitals,Gujrat,Gujrat,Isolation wards / Rooms,10,0,10
+"Tehsil Headquarter Level Hospital Dinga, Kharian, Gujrat",THQ,P&SHD Hospitals,Gujrat,Gujrat,Isolation wards / Rooms,10,0,10
+"Tehsil Headquarter Level Major Shabbir Sharif Shaheed Hospital, Kunjah, Gujrat",THQ,P&SHD Hospitals,Gujrat,Gujrat,Isolation wards / Rooms,10,0,10
+"District Headquarter Hospital, Hafizabad",DHQ,P&SHD Hospitals,Hafizabad,Hafizabad,Isolation wards / Rooms,0,0,0
+"Tehsil Headquarter Hospital, Pindi Bhattian, Hafizabad",THQ,P&SHD Hospitals,Hafizabad,Hafizabad,Isolation wards / Rooms,5,0,5
+"District Headquarter Hospital, Jhang",DHQ,P&SHD Hospitals,Jhang,Jhang,Isolation wards / Rooms,120,46,74
+"Tehsil Headquarter Government City Hospital Jhang City, Jhang",THQ,P&SHD Hospitals,Jhang,Jhang,Isolation wards / Rooms,10,0,10
+"Tehsil Headquarter Hospital, 18-Hazari, Jhang",THQ,P&SHD Hospitals,Jhang,Jhang,Isolation wards / Rooms,20,0,20
+"Tehsil Headquarter Hospital, Ahmadpur Sial, Jhang",THQ,P&SHD Hospitals,Jhang,Jhang,Isolation wards / Rooms,25,0,25
+"Tehsil Headquarter Hospital, Shorkot, Jhang",THQ,P&SHD Hospitals,Jhang,Jhang,Isolation wards / Rooms,30,6,24
+"District Headquarter Hospital, Jhelum",DHQ,P&SHD Hospitals,Jhelum,Jhelum,Isolation wards / Rooms,138,34,104
+"Tehsil Headquarter Hospital, Pind Dadan Khan, Jhelum",THQ,P&SHD Hospitals,Jhelum,Jhelum,Isolation wards / Rooms,11,0,11
+"Tehsil Headquarter Hospital, Sohawa, Jhelum",THQ,P&SHD Hospitals,Jhelum,Jhelum,Isolation wards / Rooms,5,0,5
+"Cardiac Center Cuhnian, THQ Level , Chunian, Kasur",THQ,P&SHD Hospitals,Kasur,Kasur,Isolation wards / Rooms,0,0,0
+"District Headquarter Hospital, Kasur",DHQ,P&SHD Hospitals,Kasur,Kasur,Isolation wards / Rooms,60,11,49
+"Tehsil Head Quarter Hospital Kot Radha kishan , Kot Radha Kishan, Kasur",THQ,P&SHD Hospitals,Kasur,Kasur,Isolation wards / Rooms,10,0,10
+"Tehsil Headquarter Hospital, Aziz Bibi Roshan Bheela, Kasur",THQ,P&SHD Hospitals,Kasur,Kasur,Isolation wards / Rooms,0,0,0
+"Tehsil Headquarter Hospital, Chunian, Kasur",THQ,P&SHD Hospitals,Kasur,Kasur,Isolation wards / Rooms,4,0,4
+"Tehsil Headquarter Hospital, Pattoki, Kasur",THQ,P&SHD Hospitals,Kasur,Kasur,Isolation wards / Rooms,14,0,14
+"District Headquarter Hospital, Khanewal",DHQ,P&SHD Hospitals,Khanewal,Khanewal,Isolation wards / Rooms,25,6,19
+"Tehsil Headquarter Hospital, Jahanian, Khanewal",THQ,P&SHD Hospitals,Khanewal,Khanewal,Isolation wards / Rooms,16,0,16
+"Tehsil Headquarter Hospital, Kabirwala, Khanewal",THQ,P&SHD Hospitals,Khanewal,Khanewal,Isolation wards / Rooms,20,0,20
+"Tehsil Headquarter Hospital, Mian Channu, Khanewal",THQ,P&SHD Hospitals,Khanewal,Khanewal,Isolation wards / Rooms,12,0,12
+"District Headquarter Hospital, Khushab",DHQ,P&SHD Hospitals,Khushab,Khushab,Isolation wards / Rooms,55,13,42
+"Tehsil Headquarter Hospital, Khushab",THQ,P&SHD Hospitals,Khushab,Khushab,Isolation wards / Rooms,0,0,0
+"Tehsil Headquarter Hospital, Naushera, Khushab",THQ,P&SHD Hospitals,Khushab,Khushab,Isolation wards / Rooms,20,0,20
+"Tehsil Headquarter Hospital, Noorpur Thal, Khushab",THQ,P&SHD Hospitals,Khushab,Khushab,Isolation wards / Rooms,40,0,40
+"Tehsil Headquarter Hospital, Quaidabad, Khushab",THQ,P&SHD Hospitals,Khushab,Khushab,Isolation wards / Rooms,14,0,14
+"District Headquarter Hospital, Layyah",DHQ,P&SHD Hospitals,Layyah,Layyah,Isolation wards / Rooms,44,7,37
+"Tehsil Headquarter Hospital Choubara, Chaubara, Layyah",THQ,P&SHD Hospitals,Layyah,Layyah,Isolation wards / Rooms,0,0,0
+"Tehsil Headquarter Hospital, Karor Lal-E-Son, Layyah",THQ,P&SHD Hospitals,Layyah,Layyah,Isolation wards / Rooms,4,0,4
+"Tehsil Headquarter Hospital, Thal (Mian Nawaz Sharif) Hospital, Layyah",THQ,P&SHD Hospitals,Layyah,Layyah,Isolation wards / Rooms,10,0,10
+"Tehsil Headquarter Level Hospital, Chowk Azam, Layyah",THQ,P&SHD Hospitals,Layyah,Layyah,Isolation wards / Rooms,14,0,14
+"Tehsil Headquarter Level Hospital, Fatehpur, Karor Lal-E-Son, Layyah",THQ,P&SHD Hospitals,Layyah,Layyah,Isolation wards / Rooms,12,0,12
+"Tehsil Headquarter Level Hospital, Kot Sultan, Layyah",THQ,P&SHD Hospitals,Layyah,Layyah,Isolation wards / Rooms,4,0,4
+"District Headquarter Hospital, Lodhran",DHQ,P&SHD Hospitals,Lodhran,Lodhran,Isolation wards / Rooms,14,6,8
+"Tehsil Headquarter Hospital, Kahror Pacca, Lodhran",THQ,P&SHD Hospitals,Lodhran,Lodhran,Isolation wards / Rooms,30,0,30
+"Tehsil Headquarter Hospital, Malik Tayab Awan, Duniapur, Lodhran",THQ,P&SHD Hospitals,Lodhran,Lodhran,Isolation wards / Rooms,20,1,19
+"District Headquarter Hospital, Mandi Bahuddin",DHQ,P&SHD Hospitals,Mandi Bahuddin,Mandi Bahauddin,Isolation wards / Rooms,47,0,47
+"Tehsil Headquarter Hospital, Malikwal, Mandi Bahuddin",THQ,P&SHD Hospitals,Mandi Bahuddin,Mandi Bahauddin,Isolation wards / Rooms,5,0,5
+"Tehsil Headquarter Hospital, Phalia, Mandi Bahuddin",THQ,P&SHD Hospitals,Mandi Bahuddin,Mandi Bahauddin,Isolation wards / Rooms,3,0,3
+"District Headquarter Hospital, Mianwali",DHQ,P&SHD Hospitals,Mianwali,Mianwali,Isolation wards / Rooms,31,31,0
+"Tehsil Headquarter Hospital (THQ Level), Kala Bagh, Esa Khel, Mianwali",THQ,P&SHD Hospitals,Mianwali,Mianwali,Isolation wards / Rooms,20,0,20
+"Tehsil Headquarter Hospital, Esa Khel, Mianwali",THQ,P&SHD Hospitals,Mianwali,Mianwali,Isolation wards / Rooms,0,0,0
+"Tehsil Headquarter Hospital, Piplan, Mianwali",THQ,P&SHD Hospitals,Mianwali,Mianwali,Isolation wards / Rooms,15,3,12
+"Govt. Shahbaz Sharif District Headquarter Hospital, Multan City, Multan",DHQ,P&SHD Hospitals,Multan,Multan,Isolation wards / Rooms,9,0,9
+"Tehsil Headquarter Hospital, Mushtaq Lang, Jalalpur Pirwala, Multan",THQ,P&SHD Hospitals,Multan,Multan,Isolation wards / Rooms,0,0,0
+"Tehsil Headquarter Hospital, Shuja Abad, Multan",THQ,P&SHD Hospitals,Multan,Multan,Isolation wards / Rooms,10,0,10
+"50 Bedded Tehsil Headquarter Level Hospital, Chowk Sarwar Shaheed, Kot Adu, Muzaffargarh",THQ,P&SHD Hospitals,Muzaffargarh,Muzaffargarh,Isolation wards / Rooms,10,5,5
+"District Headquarter Hospital, Muzaffargarh",DHQ,P&SHD Hospitals,Muzaffargarh,Muzaffargarh,Isolation wards / Rooms,10,1,9
+"Tehsil Headquarter Hospital, AliPur, Muzaffargarh",THQ,P&SHD Hospitals,Muzaffargarh,Muzaffargarh,Isolation wards / Rooms,20,2,18
+"Tehsil Headquarter Hospital, Jatoi, Muzaffargarh",THQ,P&SHD Hospitals,Muzaffargarh,Muzaffargarh,Isolation wards / Rooms,10,0,10
+"Tehsil Headquarter Hospital, Kot Adu, Muzaffargarh",THQ,P&SHD Hospitals,Muzaffargarh,Muzaffargarh,Isolation wards / Rooms,0,0,0
+"District Headquarter Hospital, Nankana Sahib",DHQ,P&SHD Hospitals,Nankana Sahib,Nankana Sahib,Isolation wards / Rooms,45,6,39
+"Tehsil Headquarter Hospital, Sangla Hill, Nankana Sahib",THQ,P&SHD Hospitals,Nankana Sahib,Nankana Sahib,Isolation wards / Rooms,3,3,0
+"Tehsil Headquarter Hospital, Shah Kot, Nankana Sahib",THQ,P&SHD Hospitals,Nankana Sahib,Nankana Sahib,Isolation wards / Rooms,8,0,8
+"District Headquarter Hospital, Narowal",DHQ,P&SHD Hospitals,Narowal,Narowal,Isolation wards / Rooms,48,13,35
+"Tehsil Headquarter Hospital, Shakargarh, Narowal",THQ,P&SHD Hospitals,Narowal,Narowal,Isolation wards / Rooms,10,0,10
+"District Headquarter Hospital South City Okara, Okara",DHQ,P&SHD Hospitals,Okara,Okara,Isolation wards / Rooms,4,0,4
+"District Headquarter Hospital, Okara",DHQ,P&SHD Hospitals,Okara,Okara,Isolation wards / Rooms,64,13,51
+"Tehsil Headquarter Hospital, Haveli Lakha, Depal Pur, Okara",THQ,P&SHD Hospitals,Okara,Okara,Isolation wards / Rooms,20,0,20
+"Tehsil Headquarter Hospital , Depal Pur, Okara",THQ,P&SHD Hospitals,Okara,Okara,Isolation wards / Rooms,16,3,13
+"District Headquarter Hospital, Pakpattan",DHQ,P&SHD Hospitals,Pakpattan,Pakpattan,Isolation wards / Rooms,112,32,80
+"Tehsil Headquarter Hospital, Arifwala, Pakpattan",THQ,P&SHD Hospitals,Pakpattan,Pakpattan,Isolation wards / Rooms,5,0,5
+"Tehsil Headquarter Hospital, Khanpur, Rahim Yar Khan",THQ,P&SHD Hospitals,Rahim Yar Khan,Rahim Yar Khan,Isolation wards / Rooms,12,0,12
+"Tehsil Headquarter Hospital, Liaqatpur, Rahim Yar Khan",THQ,P&SHD Hospitals,Rahim Yar Khan,Rahim Yar Khan,Isolation wards / Rooms,18,0,18
+"Tehsil Headquarter Hospital, Sadiqabad, Rahim Yar Khan",THQ,P&SHD Hospitals,Rahim Yar Khan,Rahim Yar Khan,Isolation wards / Rooms,47,0,47
+"District Headquarter Hospital, Rajanpur",DHQ,P&SHD Hospitals,Rajanpur,Rajanpur,Isolation wards / Rooms,24,0,24
+"Tehsil Headquarter Hospital, Jampur, Rajanpur",THQ,P&SHD Hospitals,Rajanpur,Rajanpur,Isolation wards / Rooms,4,0,4
+"Tehsil Headquarter Hospital, Rojhan, Rajanpur",THQ,P&SHD Hospitals,Rajanpur,Rajanpur,Isolation wards / Rooms,2,0,2
+"Tehsil Headquarter Hospital, Gujar Khan, Rawalpindi",THQ,P&SHD Hospitals,Rawalpindi,Rawalpindi,Isolation wards / Rooms,9,4,5
+"Tehsil Headquarter Hospital, Kahuta, Rawalpindi",THQ,P&SHD Hospitals,Rawalpindi,Rawalpindi,Isolation wards / Rooms,20,1,19
+"Tehsil Headquarter Hospital, Kallar Syedan, Rawalpindi",THQ,P&SHD Hospitals,Rawalpindi,Rawalpindi,Isolation wards / Rooms,8,0,8
+"Tehsil Headquarter Hospital, Kotli Sattian, Rawalpindi",THQ,P&SHD Hospitals,Rawalpindi,Rawalpindi,Isolation wards / Rooms,12,12,0
+"Tehsil Headquarter Hospital, Murree, Rawalpindi",THQ,P&SHD Hospitals,Rawalpindi,Rawalpindi,Isolation wards / Rooms,28,14,14
+"Tehsil Headquarter Hospital, Taxila, Rawalpindi",THQ,P&SHD Hospitals,Rawalpindi,Rawalpindi,Isolation wards / Rooms,13,0,13
+"Tehsil Headquarter Hospital , Chichawatni, Sahiwal",THQ,P&SHD Hospitals,Sahiwal,Sahiwal,Isolation wards / Rooms,4,2,2
+"Tehsil Headquarter Hospital , Shahpur, Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,Isolation wards / Rooms,16,0,16
+"Tehsil Headquarter Hospital Bhagtanwala, Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,Isolation wards / Rooms,0,0,0
+"Tehsil Headquarter Hospital Chak 90/SB , Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,Isolation wards / Rooms,20,0,20
+"Tehsil Headquarter Hospital, 46/SB, Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,Isolation wards / Rooms,10,0,10
+"Tehsil Headquarter Hospital, Bhalwal, Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,Isolation wards / Rooms,15,0,15
+"Tehsil Headquarter Hospital, Bhera, Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,Isolation wards / Rooms,11,0,11
+"Tehsil Headquarter Hospital, Kot Momin, Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,Isolation wards / Rooms,10,0,10
+"Tehsil Headquarter Hospital, Sahiwal, Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,Isolation wards / Rooms,4,0,4
+"Tehsil Headquarter Hospital, Sillanwali, Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,Isolation wards / Rooms,15,0,15
+"District Headquarter Hospital, Sheikhupura",DHQ,P&SHD Hospitals,Sheikhupura,Sheikhupura,Isolation wards / Rooms,54,54,0
+"Tehsil Headquarter Hospital Safdarabad, Safdar Abad, Sheikhupura",THQ,P&SHD Hospitals,Sheikhupura,Sheikhupura,Isolation wards / Rooms,20,0,20
+"Tehsil Headquarter Hospital Sharaqpur, Sharaqpur, Sheikhupura",THQ,P&SHD Hospitals,Sheikhupura,Sheikhupura,Isolation wards / Rooms,16,0,16
+"Tehsil Headquarter Hospital, Ferozewala, Sheikhupura",THQ,P&SHD Hospitals,Sheikhupura,Sheikhupura,Isolation wards / Rooms,12,0,12
+"Tehsil Headquarter Hospital, Muridkey, Sheikhupura",THQ,P&SHD Hospitals,Sheikhupura,Sheikhupura,Isolation wards / Rooms,19,0,19
+"Tehsil Headquarter Hospital, Daska, Sialkot",THQ,P&SHD Hospitals,Sialkot,Sialkot,Isolation wards / Rooms,0,0,0
+"Tehsil Headquarter Hospital, Pasrur, Sialkot",THQ,P&SHD Hospitals,Sialkot,Sialkot,Isolation wards / Rooms,20,0,20
+"Tehsil Headquarter Hospital, Sambrial, Sialkot",THQ,P&SHD Hospitals,Sialkot,Sialkot,Isolation wards / Rooms,7,0,7
+"Tehsil Headquarter Level Hospital Kotli Loharan Sialkot, Sialkot",THQ,P&SHD Hospitals,Sialkot,Sialkot,Isolation wards / Rooms,10,0,10
+"Tehsil Headquarter Hospital, Pirmahal, T.T Singh",THQ,P&SHD Hospitals,T.T Singh,Toba Tek Singh,Isolation wards / Rooms,10,0,10
+"District Headquarter Hospital, Toba Tek Singh, T.T Singh",DHQ,P&SHD Hospitals,T.T Singh,Toba Tek Singh,Isolation wards / Rooms,70,35,35
+"Govt. Eye Cum General Hospital, Gojra, T.T Singh",THQ,P&SHD Hospitals,T.T Singh,Toba Tek Singh,Isolation wards / Rooms,40,8,32
+"Tehsil Headquarter Hospital, Kamalia, T.T Singh",THQ,P&SHD Hospitals,T.T Singh,Toba Tek Singh,Isolation wards / Rooms,20,0,20
+"Wah General Hospital, Taxila, Rawalpindi",THQ,P&SHD Hospitals,Taxila,Rawalpindi,Isolation wards / Rooms,12,0,12
+"District Headquarter Hospital, Vehari",DHQ,P&SHD Hospitals,Vehari,Vehari,Isolation wards / Rooms,105,36,69
+"Tehsil Headquarter Hospital, Burewala, Vehari",THQ,P&SHD Hospitals,Vehari,Vehari,Isolation wards / Rooms,20,8,12
+"Tehsil Headquarter Hospital, Mailsi, Vehari",THQ,P&SHD Hospitals,Vehari,Vehari,Isolation wards / Rooms,10,0,10
+"Isfandyar Bukhari District Hospital, Attock",DHQ,P&SHD Hospitals,Attock,Attock,HDUs,20,6,14
+"Tehsil Headquarter Hospital Hazro, Hazro, Attock",THQ,P&SHD Hospitals,Attock,Attock,HDUs,16,2,14
+"Tehsil Headquarter Hospital, Fateh Jang, Attock",THQ,P&SHD Hospitals,Attock,Attock,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Hassanabdal, Attock",THQ,P&SHD Hospitals,Attock,Attock,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Jand, Attock",THQ,P&SHD Hospitals,Attock,Attock,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Pindi Gheb, Attock",THQ,P&SHD Hospitals,Attock,Attock,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Chishtian, Bahawalnagar",THQ,P&SHD Hospitals,Bahawalnagar,Bahawalnagar,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Fortabbas, Bahawalnagar",THQ,P&SHD Hospitals,Bahawalnagar,Bahawalnagar,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Haroonabad, Bahawalnagar",THQ,P&SHD Hospitals,Bahawalnagar,Bahawalnagar,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Minchanabad, Bahawalnagar",THQ,P&SHD Hospitals,Bahawalnagar,Bahawalnagar,HDUs,0,0,0
+"Tehsil Head Quarter Hospital Yazman, Yazman, Bahawalpur",THQ,P&SHD Hospitals,Bahawalpur,Bahawalpur,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Ahmedpur East, Bahawalpur",THQ,P&SHD Hospitals,Bahawalpur,Bahawalpur,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Hasilpur, Bahawalpur",THQ,P&SHD Hospitals,Bahawalpur,Bahawalpur,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Khairpur Tamewali, Bahawalpur",THQ,P&SHD Hospitals,Bahawalpur,Bahawalpur,HDUs,0,0,0
+"District Headquarter Hospital, Bahawalnagar",DHQ,P&SHD Hospitals,Bahwalnagar,Bahawalnagar,HDUs,1,0,1
+"District Headquarter Hospital, Bhakkar",DHQ,P&SHD Hospitals,Bhakkar,Bhakkar,HDUs,52,31,21
+"Tehsil Headquarter Hospital, Darya Khan, Bhakkar",THQ,P&SHD Hospitals,Bhakkar,Bhakkar,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Kallurkot, Bhakkar",THQ,P&SHD Hospitals,Bhakkar,Bhakkar,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Mankera, Bhakkar",THQ,P&SHD Hospitals,Bhakkar,Bhakkar,HDUs,0,0,0
+"District Headquarter Hospital, Chakwal",DHQ,P&SHD Hospitals,Chakwal,Chakwal,HDUs,2,0,2
+"Government City Hospital, Talagang, Chakwal",THQ,P&SHD Hospitals,Chakwal,Chakwal,HDUs,4,4,0
+"Tehsil Headquarter Hospital , Talagang, Chakwal",THQ,P&SHD Hospitals,Chakwal,Chakwal,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Choa Saidan Shah, Chakwal",THQ,P&SHD Hospitals,Chakwal,Chakwal,HDUs,0,0,0
+"Trauma Center-Tehsil Headquarter Hospital , Kallar Kahar, Chakwal",THQ,P&SHD Hospitals,Chakwal,Chakwal,HDUs,5,0,5
+"District Headquarter Hospital, Chiniot",DHQ,P&SHD Hospitals,Chiniot,Chiniot,HDUs,25,19,6
+"Tehsil Headquarter Hospital, Bhowana, Chiniot",THQ,P&SHD Hospitals,Chiniot,Chiniot,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Lalian, Chiniot",THQ,P&SHD Hospitals,Chiniot,Chiniot,HDUs,2,0,2
+"Tehsil Headquarter Hospital, Taunsa Sharif, Taunsa Sharif, Dera Ghazi Khan",THQ,P&SHD Hospitals,Dera Ghazi Khan,Dera Ghazi Khan,HDUs,0,0,0
+"Tehsil Headquarter Level Hospital, Kot Chutta, Kot Chutta, Dera Ghazi Khan",THQ,P&SHD Hospitals,Dera Ghazi Khan,Dera Ghazi Khan,HDUs,0,0,0
+"Government General Hospital 224/RB, Faisalabad City, Faisalabad",THQ,P&SHD Hospitals,Faisalabad,Faisalabad,HDUs,0,0,0
+"Tehsil Headquarter Govt. General Hospital Samanabad, Faisalabad City, Faisalabad",THQ,P&SHD Hospitals,Faisalabad,Faisalabad,HDUs,0,0,0
+"Tehsil Headquarter Hospital , Jaranwala, Faisalabad",THQ,P&SHD Hospitals,Faisalabad,Faisalabad,HDUs,0,0,0
+"Tehsil Headquarter Hospital , Samundri, Faisalabad",THQ,P&SHD Hospitals,Faisalabad,Faisalabad,HDUs,0,0,0
+"Tehsil Headquarter Hospital , Tandlianwala, Faisalabad",THQ,P&SHD Hospitals,Faisalabad,Faisalabad,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Chak Jhumra, Faisalabad",THQ,P&SHD Hospitals,Faisalabad,Faisalabad,HDUs,0,0,0
+"Tehsil Headquarter Hospital Wazirabad, Wazirabad, Gujranwala",THQ,P&SHD Hospitals,Gujranwala,Gujranwala,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Kamoke, Gujranwala",THQ,P&SHD Hospitals,Gujranwala,Gujranwala,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Nowshera Virkan, Gujranwala",THQ,P&SHD Hospitals,Gujranwala,Gujranwala,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Kharian, Gujrat",THQ,P&SHD Hospitals,Gujrat,Gujrat,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Sarai Alamgir, Gujrat",THQ,P&SHD Hospitals,Gujrat,Gujrat,HDUs,12,0,12
+"Tehsil Headquarter Level Hospital / Government Maternity Hospital, Lala Musa, Kharian, Gujrat",THQ,P&SHD Hospitals,Gujrat,Gujrat,HDUs,0,0,0
+"Tehsil Headquarter Level Hospital Dinga, Kharian, Gujrat",THQ,P&SHD Hospitals,Gujrat,Gujrat,HDUs,10,0,10
+"Tehsil Headquarter Level Major Shabbir Sharif Shaheed Hospital, Kunjah, Gujrat",THQ,P&SHD Hospitals,Gujrat,Gujrat,HDUs,0,0,0
+"District Headquarter Hospital, Hafizabad",DHQ,P&SHD Hospitals,Hafizabad,Hafizabad,HDUs,40,15,25
+"Tehsil Headquarter Hospital, Pindi Bhattian, Hafizabad",THQ,P&SHD Hospitals,Hafizabad,Hafizabad,HDUs,0,0,0
+"District Headquarter Hospital, Jhang",DHQ,P&SHD Hospitals,Jhang,Jhang,HDUs,4,4,0
+"Tehsil Headquarter Government City Hospital Jhang City, Jhang",THQ,P&SHD Hospitals,Jhang,Jhang,HDUs,4,0,4
+"Tehsil Headquarter Hospital, 18-Hazari, Jhang",THQ,P&SHD Hospitals,Jhang,Jhang,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Ahmadpur Sial, Jhang",THQ,P&SHD Hospitals,Jhang,Jhang,HDUs,5,0,5
+"Tehsil Headquarter Hospital, Shorkot, Jhang",THQ,P&SHD Hospitals,Jhang,Jhang,HDUs,0,0,0
+"District Headquarter Hospital, Jhelum",DHQ,P&SHD Hospitals,Jhelum,Jhelum,HDUs,78,21,57
+"Tehsil Headquarter Hospital, Pind Dadan Khan, Jhelum",THQ,P&SHD Hospitals,Jhelum,Jhelum,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Sohawa, Jhelum",THQ,P&SHD Hospitals,Jhelum,Jhelum,HDUs,0,0,0
+"Cardiac Center Cuhnian, THQ Level , Chunian, Kasur",THQ,P&SHD Hospitals,Kasur,Kasur,HDUs,0,0,0
+"District Headquarter Hospital, Kasur",DHQ,P&SHD Hospitals,Kasur,Kasur,HDUs,1,1,0
+"Tehsil Head Quarter Hospital Kot Radha kishan , Kot Radha Kishan, Kasur",THQ,P&SHD Hospitals,Kasur,Kasur,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Aziz Bibi Roshan Bheela, Kasur",THQ,P&SHD Hospitals,Kasur,Kasur,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Chunian, Kasur",THQ,P&SHD Hospitals,Kasur,Kasur,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Pattoki, Kasur",THQ,P&SHD Hospitals,Kasur,Kasur,HDUs,0,0,0
+"District Headquarter Hospital, Khanewal",DHQ,P&SHD Hospitals,Khanewal,Khanewal,HDUs,1,0,1
+"Tehsil Headquarter Hospital, Jahanian, Khanewal",THQ,P&SHD Hospitals,Khanewal,Khanewal,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Kabirwala, Khanewal",THQ,P&SHD Hospitals,Khanewal,Khanewal,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Mian Channu, Khanewal",THQ,P&SHD Hospitals,Khanewal,Khanewal,HDUs,0,0,0
+"District Headquarter Hospital, Khushab",DHQ,P&SHD Hospitals,Khushab,Khushab,HDUs,5,0,5
+"Tehsil Headquarter Hospital, Khushab",THQ,P&SHD Hospitals,Khushab,Khushab,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Naushera, Khushab",THQ,P&SHD Hospitals,Khushab,Khushab,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Noorpur Thal, Khushab",THQ,P&SHD Hospitals,Khushab,Khushab,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Quaidabad, Khushab",THQ,P&SHD Hospitals,Khushab,Khushab,HDUs,0,0,0
+"District Headquarter Hospital, Layyah",DHQ,P&SHD Hospitals,Layyah,Layyah,HDUs,8,8,0
+"Tehsil Headquarter Hospital Choubara, Chaubara, Layyah",THQ,P&SHD Hospitals,Layyah,Layyah,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Karor Lal-E-Son, Layyah",THQ,P&SHD Hospitals,Layyah,Layyah,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Thal (Mian Nawaz Sharif) Hospital, Layyah",THQ,P&SHD Hospitals,Layyah,Layyah,HDUs,0,0,0
+"Tehsil Headquarter Level Hospital, Chowk Azam, Layyah",THQ,P&SHD Hospitals,Layyah,Layyah,HDUs,2,0,2
+"Tehsil Headquarter Level Hospital, Fatehpur, Karor Lal-E-Son, Layyah",THQ,P&SHD Hospitals,Layyah,Layyah,HDUs,0,0,0
+"Tehsil Headquarter Level Hospital, Kot Sultan, Layyah",THQ,P&SHD Hospitals,Layyah,Layyah,HDUs,0,0,0
+"District Headquarter Hospital, Lodhran",DHQ,P&SHD Hospitals,Lodhran,Lodhran,HDUs,4,0,4
+"Tehsil Headquarter Hospital, Kahror Pacca, Lodhran",THQ,P&SHD Hospitals,Lodhran,Lodhran,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Malik Tayab Awan, Duniapur, Lodhran",THQ,P&SHD Hospitals,Lodhran,Lodhran,HDUs,0,0,0
+"District Headquarter Hospital, Mandi Bahuddin",DHQ,P&SHD Hospitals,Mandi Bahuddin,Mandi Bahauddin,HDUs,2,0,2
+"Tehsil Headquarter Hospital, Malikwal, Mandi Bahuddin",THQ,P&SHD Hospitals,Mandi Bahuddin,Mandi Bahauddin,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Phalia, Mandi Bahuddin",THQ,P&SHD Hospitals,Mandi Bahuddin,Mandi Bahauddin,HDUs,0,0,0
+"District Headquarter Hospital, Mianwali",DHQ,P&SHD Hospitals,Mianwali,Mianwali,HDUs,6,0,6
+"Tehsil Headquarter Hospital (THQ Level), Kala Bagh, Esa Khel, Mianwali",THQ,P&SHD Hospitals,Mianwali,Mianwali,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Esa Khel, Mianwali",THQ,P&SHD Hospitals,Mianwali,Mianwali,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Piplan, Mianwali",THQ,P&SHD Hospitals,Mianwali,Mianwali,HDUs,0,0,0
+"Govt. Shahbaz Sharif District Headquarter Hospital, Multan City, Multan",DHQ,P&SHD Hospitals,Multan,Multan,HDUs,8,0,8
+"Tehsil Headquarter Hospital, Mushtaq Lang, Jalalpur Pirwala, Multan",THQ,P&SHD Hospitals,Multan,Multan,HDUs,1,0,1
+"Tehsil Headquarter Hospital, Shuja Abad, Multan",THQ,P&SHD Hospitals,Multan,Multan,HDUs,10,0,10
+"50 Bedded Tehsil Headquarter Level Hospital, Chowk Sarwar Shaheed, Kot Adu, Muzaffargarh",THQ,P&SHD Hospitals,Muzaffargarh,Muzaffargarh,HDUs,0,0,0
+"District Headquarter Hospital, Muzaffargarh",DHQ,P&SHD Hospitals,Muzaffargarh,Muzaffargarh,HDUs,2,1,1
+"Tehsil Headquarter Hospital, AliPur, Muzaffargarh",THQ,P&SHD Hospitals,Muzaffargarh,Muzaffargarh,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Jatoi, Muzaffargarh",THQ,P&SHD Hospitals,Muzaffargarh,Muzaffargarh,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Kot Adu, Muzaffargarh",THQ,P&SHD Hospitals,Muzaffargarh,Muzaffargarh,HDUs,0,0,0
+"District Headquarter Hospital, Nankana Sahib",DHQ,P&SHD Hospitals,Nankana Sahib,Nankana Sahib,HDUs,22,6,16
+"Tehsil Headquarter Hospital, Sangla Hill, Nankana Sahib",THQ,P&SHD Hospitals,Nankana Sahib,Nankana Sahib,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Shah Kot, Nankana Sahib",THQ,P&SHD Hospitals,Nankana Sahib,Nankana Sahib,HDUs,3,0,3
+"District Headquarter Hospital, Narowal",DHQ,P&SHD Hospitals,Narowal,Narowal,HDUs,30,0,30
+"Tehsil Headquarter Hospital, Shakargarh, Narowal",THQ,P&SHD Hospitals,Narowal,Narowal,HDUs,0,0,0
+"District Headquarter Hospital South City Okara, Okara",DHQ,P&SHD Hospitals,Okara,Okara,HDUs,75,9,66
+"District Headquarter Hospital, Okara",DHQ,P&SHD Hospitals,Okara,Okara,HDUs,8,6,2
+"Tehsil Headquarter Hospital, Haveli Lakha, Depal Pur, Okara",THQ,P&SHD Hospitals,Okara,Okara,HDUs,0,0,0
+"Tehsil Headquarter Hospital , Depal Pur, Okara",THQ,P&SHD Hospitals,Okara,Okara,HDUs,0,0,0
+"District Headquarter Hospital, Pakpattan",DHQ,P&SHD Hospitals,Pakpattan,Pakpattan,HDUs,4,3,1
+"Tehsil Headquarter Hospital, Arifwala, Pakpattan",THQ,P&SHD Hospitals,Pakpattan,Pakpattan,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Khanpur, Rahim Yar Khan",THQ,P&SHD Hospitals,Rahim Yar Khan,Rahim Yar Khan,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Liaqatpur, Rahim Yar Khan",THQ,P&SHD Hospitals,Rahim Yar Khan,Rahim Yar Khan,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Sadiqabad, Rahim Yar Khan",THQ,P&SHD Hospitals,Rahim Yar Khan,Rahim Yar Khan,HDUs,0,0,0
+"District Headquarter Hospital, Rajanpur",DHQ,P&SHD Hospitals,Rajanpur,Rajanpur,HDUs,8,0,8
+"Tehsil Headquarter Hospital, Jampur, Rajanpur",THQ,P&SHD Hospitals,Rajanpur,Rajanpur,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Rojhan, Rajanpur",THQ,P&SHD Hospitals,Rajanpur,Rajanpur,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Gujar Khan, Rawalpindi",THQ,P&SHD Hospitals,Rawalpindi,Rawalpindi,HDUs,4,4,0
+"Tehsil Headquarter Hospital, Kahuta, Rawalpindi",THQ,P&SHD Hospitals,Rawalpindi,Rawalpindi,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Kallar Syedan, Rawalpindi",THQ,P&SHD Hospitals,Rawalpindi,Rawalpindi,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Kotli Sattian, Rawalpindi",THQ,P&SHD Hospitals,Rawalpindi,Rawalpindi,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Murree, Rawalpindi",THQ,P&SHD Hospitals,Rawalpindi,Rawalpindi,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Taxila, Rawalpindi",THQ,P&SHD Hospitals,Rawalpindi,Rawalpindi,HDUs,0,0,0
+"Tehsil Headquarter Hospital , Chichawatni, Sahiwal",THQ,P&SHD Hospitals,Sahiwal,Sahiwal,HDUs,0,0,0
+"Tehsil Headquarter Hospital , Shahpur, Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,HDUs,0,0,0
+"Tehsil Headquarter Hospital Bhagtanwala, Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,HDUs,0,0,0
+"Tehsil Headquarter Hospital Chak 90/SB , Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,HDUs,0,0,0
+"Tehsil Headquarter Hospital, 46/SB, Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Bhalwal, Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Bhera, Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Kot Momin, Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,HDUs,10,0,10
+"Tehsil Headquarter Hospital, Sahiwal, Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Sillanwali, Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,HDUs,11,0,11
+"District Headquarter Hospital, Sheikhupura",DHQ,P&SHD Hospitals,Sheikhupura,Sheikhupura,HDUs,4,4,0
+"Tehsil Headquarter Hospital Safdarabad, Safdar Abad, Sheikhupura",THQ,P&SHD Hospitals,Sheikhupura,Sheikhupura,HDUs,0,0,0
+"Tehsil Headquarter Hospital Sharaqpur, Sharaqpur, Sheikhupura",THQ,P&SHD Hospitals,Sheikhupura,Sheikhupura,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Ferozewala, Sheikhupura",THQ,P&SHD Hospitals,Sheikhupura,Sheikhupura,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Muridkey, Sheikhupura",THQ,P&SHD Hospitals,Sheikhupura,Sheikhupura,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Daska, Sialkot",THQ,P&SHD Hospitals,Sialkot,Sialkot,HDUs,11,0,11
+"Tehsil Headquarter Hospital, Pasrur, Sialkot",THQ,P&SHD Hospitals,Sialkot,Sialkot,HDUs,20,0,20
+"Tehsil Headquarter Hospital, Sambrial, Sialkot",THQ,P&SHD Hospitals,Sialkot,Sialkot,HDUs,0,0,0
+"Tehsil Headquarter Level Hospital Kotli Loharan Sialkot, Sialkot",THQ,P&SHD Hospitals,Sialkot,Sialkot,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Pirmahal, T.T Singh",THQ,P&SHD Hospitals,T.T Singh,Toba Tek Singh,HDUs,0,0,0
+"District Headquarter Hospital, Toba Tek Singh, T.T Singh",DHQ,P&SHD Hospitals,T.T Singh,Toba Tek Singh,HDUs,45,0,45
+"Govt. Eye Cum General Hospital, Gojra, T.T Singh",THQ,P&SHD Hospitals,T.T Singh,Toba Tek Singh,HDUs,0,0,0
+"Tehsil Headquarter Hospital, Kamalia, T.T Singh",THQ,P&SHD Hospitals,T.T Singh,Toba Tek Singh,HDUs,0,0,0
+"Wah General Hospital, Taxila, Rawalpindi",THQ,P&SHD Hospitals,Taxila,Rawalpindi,HDUs,0,0,0
+"District Headquarter Hospital, Vehari",DHQ,P&SHD Hospitals,Vehari,Vehari,HDUs,15,6,9
+"Tehsil Headquarter Hospital, Burewala, Vehari",THQ,P&SHD Hospitals,Vehari,Vehari,HDUs,20,0,20
+"Tehsil Headquarter Hospital, Mailsi, Vehari",THQ,P&SHD Hospitals,Vehari,Vehari,HDUs,0,0,0
+"Isfandyar Bukhari District Hospital, Attock",DHQ,P&SHD Hospitals,Attock,Attock,Ventilators,4,0,4
+"Tehsil Headquarter Hospital Hazro, Hazro, Attock",THQ,P&SHD Hospitals,Attock,Attock,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Fateh Jang, Attock",THQ,P&SHD Hospitals,Attock,Attock,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Hassanabdal, Attock",THQ,P&SHD Hospitals,Attock,Attock,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Jand, Attock",THQ,P&SHD Hospitals,Attock,Attock,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Pindi Gheb, Attock",THQ,P&SHD Hospitals,Attock,Attock,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Chishtian, Bahawalnagar",THQ,P&SHD Hospitals,Bahawalnagar,Bahawalnagar,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Fortabbas, Bahawalnagar",THQ,P&SHD Hospitals,Bahawalnagar,Bahawalnagar,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Haroonabad, Bahawalnagar",THQ,P&SHD Hospitals,Bahawalnagar,Bahawalnagar,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Minchanabad, Bahawalnagar",THQ,P&SHD Hospitals,Bahawalnagar,Bahawalnagar,Ventilators,0,0,0
+"Tehsil Head Quarter Hospital Yazman, Yazman, Bahawalpur",THQ,P&SHD Hospitals,Bahawalpur,Bahawalpur,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Ahmedpur East, Bahawalpur",THQ,P&SHD Hospitals,Bahawalpur,Bahawalpur,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Hasilpur, Bahawalpur",THQ,P&SHD Hospitals,Bahawalpur,Bahawalpur,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Khairpur Tamewali, Bahawalpur",THQ,P&SHD Hospitals,Bahawalpur,Bahawalpur,Ventilators,0,0,0
+"District Headquarter Hospital, Bahawalnagar",DHQ,P&SHD Hospitals,Bahwalnagar,Bahawalnagar,Ventilators,3,0,3
+"District Headquarter Hospital, Bhakkar",DHQ,P&SHD Hospitals,Bhakkar,Bhakkar,Ventilators,9,6,3
+"Tehsil Headquarter Hospital, Darya Khan, Bhakkar",THQ,P&SHD Hospitals,Bhakkar,Bhakkar,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Kallurkot, Bhakkar",THQ,P&SHD Hospitals,Bhakkar,Bhakkar,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Mankera, Bhakkar",THQ,P&SHD Hospitals,Bhakkar,Bhakkar,Ventilators,0,0,0
+"District Headquarter Hospital, Chakwal",DHQ,P&SHD Hospitals,Chakwal,Chakwal,Ventilators,5,0,5
+"Government City Hospital, Talagang, Chakwal",THQ,P&SHD Hospitals,Chakwal,Chakwal,Ventilators,0,0,0
+"Tehsil Headquarter Hospital , Talagang, Chakwal",THQ,P&SHD Hospitals,Chakwal,Chakwal,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Choa Saidan Shah, Chakwal",THQ,P&SHD Hospitals,Chakwal,Chakwal,Ventilators,0,0,0
+"Trauma Center-Tehsil Headquarter Hospital , Kallar Kahar, Chakwal",THQ,P&SHD Hospitals,Chakwal,Chakwal,Ventilators,0,0,0
+"District Headquarter Hospital, Chiniot",DHQ,P&SHD Hospitals,Chiniot,Chiniot,Ventilators,1,0,1
+"Tehsil Headquarter Hospital, Bhowana, Chiniot",THQ,P&SHD Hospitals,Chiniot,Chiniot,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Lalian, Chiniot",THQ,P&SHD Hospitals,Chiniot,Chiniot,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Taunsa Sharif, Taunsa Sharif, Dera Ghazi Khan",THQ,P&SHD Hospitals,Dera Ghazi Khan,Dera Ghazi Khan,Ventilators,0,0,0
+"Tehsil Headquarter Level Hospital, Kot Chutta, Kot Chutta, Dera Ghazi Khan",THQ,P&SHD Hospitals,Dera Ghazi Khan,Dera Ghazi Khan,Ventilators,0,0,0
+"Government General Hospital 224/RB, Faisalabad City, Faisalabad",THQ,P&SHD Hospitals,Faisalabad,Faisalabad,Ventilators,0,0,0
+"Tehsil Headquarter Govt. General Hospital Samanabad, Faisalabad City, Faisalabad",THQ,P&SHD Hospitals,Faisalabad,Faisalabad,Ventilators,0,0,0
+"Tehsil Headquarter Hospital , Jaranwala, Faisalabad",THQ,P&SHD Hospitals,Faisalabad,Faisalabad,Ventilators,0,0,0
+"Tehsil Headquarter Hospital , Samundri, Faisalabad",THQ,P&SHD Hospitals,Faisalabad,Faisalabad,Ventilators,0,0,0
+"Tehsil Headquarter Hospital , Tandlianwala, Faisalabad",THQ,P&SHD Hospitals,Faisalabad,Faisalabad,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Chak Jhumra, Faisalabad",THQ,P&SHD Hospitals,Faisalabad,Faisalabad,Ventilators,0,0,0
+"Tehsil Headquarter Hospital Wazirabad, Wazirabad, Gujranwala",THQ,P&SHD Hospitals,Gujranwala,Gujranwala,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Kamoke, Gujranwala",THQ,P&SHD Hospitals,Gujranwala,Gujranwala,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Nowshera Virkan, Gujranwala",THQ,P&SHD Hospitals,Gujranwala,Gujranwala,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Kharian, Gujrat",THQ,P&SHD Hospitals,Gujrat,Gujrat,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Sarai Alamgir, Gujrat",THQ,P&SHD Hospitals,Gujrat,Gujrat,Ventilators,0,0,0
+"Tehsil Headquarter Level Hospital / Government Maternity Hospital, Lala Musa, Kharian, Gujrat",THQ,P&SHD Hospitals,Gujrat,Gujrat,Ventilators,0,0,0
+"Tehsil Headquarter Level Hospital Dinga, Kharian, Gujrat",THQ,P&SHD Hospitals,Gujrat,Gujrat,Ventilators,0,0,0
+"Tehsil Headquarter Level Major Shabbir Sharif Shaheed Hospital, Kunjah, Gujrat",THQ,P&SHD Hospitals,Gujrat,Gujrat,Ventilators,0,0,0
+"District Headquarter Hospital, Hafizabad",DHQ,P&SHD Hospitals,Hafizabad,Hafizabad,Ventilators,4,0,4
+"Tehsil Headquarter Hospital, Pindi Bhattian, Hafizabad",THQ,P&SHD Hospitals,Hafizabad,Hafizabad,Ventilators,0,0,0
+"District Headquarter Hospital, Jhang",DHQ,P&SHD Hospitals,Jhang,Jhang,Ventilators,2,0,2
+"Tehsil Headquarter Government City Hospital Jhang City, Jhang",THQ,P&SHD Hospitals,Jhang,Jhang,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, 18-Hazari, Jhang",THQ,P&SHD Hospitals,Jhang,Jhang,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Ahmadpur Sial, Jhang",THQ,P&SHD Hospitals,Jhang,Jhang,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Shorkot, Jhang",THQ,P&SHD Hospitals,Jhang,Jhang,Ventilators,0,0,0
+"District Headquarter Hospital, Jhelum",DHQ,P&SHD Hospitals,Jhelum,Jhelum,Ventilators,6,0,6
+"Tehsil Headquarter Hospital, Pind Dadan Khan, Jhelum",THQ,P&SHD Hospitals,Jhelum,Jhelum,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Sohawa, Jhelum",THQ,P&SHD Hospitals,Jhelum,Jhelum,Ventilators,0,0,0
+"Cardiac Center Cuhnian, THQ Level , Chunian, Kasur",THQ,P&SHD Hospitals,Kasur,Kasur,Ventilators,0,0,0
+"District Headquarter Hospital, Kasur",DHQ,P&SHD Hospitals,Kasur,Kasur,Ventilators,4,0,4
+"Tehsil Head Quarter Hospital Kot Radha kishan , Kot Radha Kishan, Kasur",THQ,P&SHD Hospitals,Kasur,Kasur,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Aziz Bibi Roshan Bheela, Kasur",THQ,P&SHD Hospitals,Kasur,Kasur,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Chunian, Kasur",THQ,P&SHD Hospitals,Kasur,Kasur,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Pattoki, Kasur",THQ,P&SHD Hospitals,Kasur,Kasur,Ventilators,0,0,0
+"District Headquarter Hospital, Khanewal",DHQ,P&SHD Hospitals,Khanewal,Khanewal,Ventilators,1,0,1
+"Tehsil Headquarter Hospital, Jahanian, Khanewal",THQ,P&SHD Hospitals,Khanewal,Khanewal,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Kabirwala, Khanewal",THQ,P&SHD Hospitals,Khanewal,Khanewal,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Mian Channu, Khanewal",THQ,P&SHD Hospitals,Khanewal,Khanewal,Ventilators,0,0,0
+"District Headquarter Hospital, Khushab",DHQ,P&SHD Hospitals,Khushab,Khushab,Ventilators,2,2,0
+"Tehsil Headquarter Hospital, Khushab",THQ,P&SHD Hospitals,Khushab,Khushab,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Naushera, Khushab",THQ,P&SHD Hospitals,Khushab,Khushab,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Noorpur Thal, Khushab",THQ,P&SHD Hospitals,Khushab,Khushab,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Quaidabad, Khushab",THQ,P&SHD Hospitals,Khushab,Khushab,Ventilators,0,0,0
+"District Headquarter Hospital, Layyah",DHQ,P&SHD Hospitals,Layyah,Layyah,Ventilators,8,8,0
+"Tehsil Headquarter Hospital Choubara, Chaubara, Layyah",THQ,P&SHD Hospitals,Layyah,Layyah,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Karor Lal-E-Son, Layyah",THQ,P&SHD Hospitals,Layyah,Layyah,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Thal (Mian Nawaz Sharif) Hospital, Layyah",THQ,P&SHD Hospitals,Layyah,Layyah,Ventilators,0,0,0
+"Tehsil Headquarter Level Hospital, Chowk Azam, Layyah",THQ,P&SHD Hospitals,Layyah,Layyah,Ventilators,0,0,0
+"Tehsil Headquarter Level Hospital, Fatehpur, Karor Lal-E-Son, Layyah",THQ,P&SHD Hospitals,Layyah,Layyah,Ventilators,0,0,0
+"Tehsil Headquarter Level Hospital, Kot Sultan, Layyah",THQ,P&SHD Hospitals,Layyah,Layyah,Ventilators,0,0,0
+"District Headquarter Hospital, Lodhran",DHQ,P&SHD Hospitals,Lodhran,Lodhran,Ventilators,2,1,1
+"Tehsil Headquarter Hospital, Kahror Pacca, Lodhran",THQ,P&SHD Hospitals,Lodhran,Lodhran,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Malik Tayab Awan, Duniapur, Lodhran",THQ,P&SHD Hospitals,Lodhran,Lodhran,Ventilators,0,0,0
+"District Headquarter Hospital, Mandi Bahuddin",DHQ,P&SHD Hospitals,Mandi Bahuddin,Mandi Bahauddin,Ventilators,3,0,3
+"Tehsil Headquarter Hospital, Malikwal, Mandi Bahuddin",THQ,P&SHD Hospitals,Mandi Bahuddin,Mandi Bahauddin,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Phalia, Mandi Bahuddin",THQ,P&SHD Hospitals,Mandi Bahuddin,Mandi Bahauddin,Ventilators,0,0,0
+"District Headquarter Hospital, Mianwali",DHQ,P&SHD Hospitals,Mianwali,Mianwali,Ventilators,5,0,5
+"Tehsil Headquarter Hospital (THQ Level), Kala Bagh, Esa Khel, Mianwali",THQ,P&SHD Hospitals,Mianwali,Mianwali,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Esa Khel, Mianwali",THQ,P&SHD Hospitals,Mianwali,Mianwali,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Piplan, Mianwali",THQ,P&SHD Hospitals,Mianwali,Mianwali,Ventilators,0,0,0
+"Govt. Shahbaz Sharif District Headquarter Hospital, Multan City, Multan",DHQ,P&SHD Hospitals,Multan,Multan,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Mushtaq Lang, Jalalpur Pirwala, Multan",THQ,P&SHD Hospitals,Multan,Multan,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Shuja Abad, Multan",THQ,P&SHD Hospitals,Multan,Multan,Ventilators,0,0,0
+"50 Bedded Tehsil Headquarter Level Hospital, Chowk Sarwar Shaheed, Kot Adu, Muzaffargarh",THQ,P&SHD Hospitals,Muzaffargarh,Muzaffargarh,Ventilators,0,0,0
+"District Headquarter Hospital, Muzaffargarh",DHQ,P&SHD Hospitals,Muzaffargarh,Muzaffargarh,Ventilators,1,0,1
+"Tehsil Headquarter Hospital, AliPur, Muzaffargarh",THQ,P&SHD Hospitals,Muzaffargarh,Muzaffargarh,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Jatoi, Muzaffargarh",THQ,P&SHD Hospitals,Muzaffargarh,Muzaffargarh,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Kot Adu, Muzaffargarh",THQ,P&SHD Hospitals,Muzaffargarh,Muzaffargarh,Ventilators,0,0,0
+"District Headquarter Hospital, Nankana Sahib",DHQ,P&SHD Hospitals,Nankana Sahib,Nankana Sahib,Ventilators,4,0,4
+"Tehsil Headquarter Hospital, Sangla Hill, Nankana Sahib",THQ,P&SHD Hospitals,Nankana Sahib,Nankana Sahib,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Shah Kot, Nankana Sahib",THQ,P&SHD Hospitals,Nankana Sahib,Nankana Sahib,Ventilators,0,0,0
+"District Headquarter Hospital, Narowal",DHQ,P&SHD Hospitals,Narowal,Narowal,Ventilators,2,0,2
+"Tehsil Headquarter Hospital, Shakargarh, Narowal",THQ,P&SHD Hospitals,Narowal,Narowal,Ventilators,0,0,0
+"District Headquarter Hospital South City Okara, Okara",DHQ,P&SHD Hospitals,Okara,Okara,Ventilators,0,0,0
+"District Headquarter Hospital, Okara",DHQ,P&SHD Hospitals,Okara,Okara,Ventilators,2,0,2
+"Tehsil Headquarter Hospital, Haveli Lakha, Depal Pur, Okara",THQ,P&SHD Hospitals,Okara,Okara,Ventilators,1,0,1
+"Tehsil Headquarter Hospital , Depal Pur, Okara",THQ,P&SHD Hospitals,Okara,Okara,Ventilators,0,0,0
+"District Headquarter Hospital, Pakpattan",DHQ,P&SHD Hospitals,Pakpattan,Pakpattan,Ventilators,2,0,2
+"Tehsil Headquarter Hospital, Arifwala, Pakpattan",THQ,P&SHD Hospitals,Pakpattan,Pakpattan,Ventilators,1,0,1
+"Tehsil Headquarter Hospital, Khanpur, Rahim Yar Khan",THQ,P&SHD Hospitals,Rahim Yar Khan,Rahim Yar Khan,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Liaqatpur, Rahim Yar Khan",THQ,P&SHD Hospitals,Rahim Yar Khan,Rahim Yar Khan,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Sadiqabad, Rahim Yar Khan",THQ,P&SHD Hospitals,Rahim Yar Khan,Rahim Yar Khan,Ventilators,0,0,0
+"District Headquarter Hospital, Rajanpur",DHQ,P&SHD Hospitals,Rajanpur,Rajanpur,Ventilators,3,0,3
+"Tehsil Headquarter Hospital, Jampur, Rajanpur",THQ,P&SHD Hospitals,Rajanpur,Rajanpur,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Rojhan, Rajanpur",THQ,P&SHD Hospitals,Rajanpur,Rajanpur,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Gujar Khan, Rawalpindi",THQ,P&SHD Hospitals,Rawalpindi,Rawalpindi,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Kahuta, Rawalpindi",THQ,P&SHD Hospitals,Rawalpindi,Rawalpindi,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Kallar Syedan, Rawalpindi",THQ,P&SHD Hospitals,Rawalpindi,Rawalpindi,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Kotli Sattian, Rawalpindi",THQ,P&SHD Hospitals,Rawalpindi,Rawalpindi,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Murree, Rawalpindi",THQ,P&SHD Hospitals,Rawalpindi,Rawalpindi,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Taxila, Rawalpindi",THQ,P&SHD Hospitals,Rawalpindi,Rawalpindi,Ventilators,0,0,0
+"Tehsil Headquarter Hospital , Chichawatni, Sahiwal",THQ,P&SHD Hospitals,Sahiwal,Sahiwal,Ventilators,0,0,0
+"Tehsil Headquarter Hospital , Shahpur, Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,Ventilators,0,0,0
+"Tehsil Headquarter Hospital Bhagtanwala, Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,Ventilators,0,0,0
+"Tehsil Headquarter Hospital Chak 90/SB , Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, 46/SB, Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Bhalwal, Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Bhera, Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Kot Momin, Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Sahiwal, Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Sillanwali, Sargodha",THQ,P&SHD Hospitals,Sargodha,Sargodha,Ventilators,0,0,0
+"District Headquarter Hospital, Sheikhupura",DHQ,P&SHD Hospitals,Sheikhupura,Sheikhupura,Ventilators,4,2,2
+"Tehsil Headquarter Hospital Safdarabad, Safdar Abad, Sheikhupura",THQ,P&SHD Hospitals,Sheikhupura,Sheikhupura,Ventilators,0,0,0
+"Tehsil Headquarter Hospital Sharaqpur, Sharaqpur, Sheikhupura",THQ,P&SHD Hospitals,Sheikhupura,Sheikhupura,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Ferozewala, Sheikhupura",THQ,P&SHD Hospitals,Sheikhupura,Sheikhupura,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Muridkey, Sheikhupura",THQ,P&SHD Hospitals,Sheikhupura,Sheikhupura,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Daska, Sialkot",THQ,P&SHD Hospitals,Sialkot,Sialkot,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Pasrur, Sialkot",THQ,P&SHD Hospitals,Sialkot,Sialkot,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Sambrial, Sialkot",THQ,P&SHD Hospitals,Sialkot,Sialkot,Ventilators,0,0,0
+"Tehsil Headquarter Level Hospital Kotli Loharan Sialkot, Sialkot",THQ,P&SHD Hospitals,Sialkot,Sialkot,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Pirmahal, T.T Singh",THQ,P&SHD Hospitals,T.T Singh,Toba Tek Singh,Ventilators,0,0,0
+"District Headquarter Hospital, Toba Tek Singh, T.T Singh",DHQ,P&SHD Hospitals,T.T Singh,Toba Tek Singh,Ventilators,5,0,5
+"Govt. Eye Cum General Hospital, Gojra, T.T Singh",THQ,P&SHD Hospitals,T.T Singh,Toba Tek Singh,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Kamalia, T.T Singh",THQ,P&SHD Hospitals,T.T Singh,Toba Tek Singh,Ventilators,0,0,0
+"Wah General Hospital, Taxila, Rawalpindi",THQ,P&SHD Hospitals,Taxila,Rawalpindi,Ventilators,8,0,8
+"District Headquarter Hospital, Vehari",DHQ,P&SHD Hospitals,Vehari,Vehari,Ventilators,6,0,6
+"Tehsil Headquarter Hospital, Burewala, Vehari",THQ,P&SHD Hospitals,Vehari,Vehari,Ventilators,0,0,0
+"Tehsil Headquarter Hospital, Mailsi, Vehari",THQ,P&SHD Hospitals,Vehari,Vehari,Ventilators,0,0,0

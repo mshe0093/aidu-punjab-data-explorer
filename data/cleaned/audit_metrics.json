@@ -1,0 +1,117 @@
+{
+  "literacy": {
+    "file": "literacy-ratio-by-district-the-punjab-1998-and-2017-censuses-percentage.csv",
+    "raw_rows": 46,
+    "raw_columns": [
+      "Division / District",
+      "1998",
+      "2017",
+      "Urban 2017 Census",
+      "Rural 2017 Census",
+      "Male 2017 Census",
+      "Female 2017 Census"
+    ],
+    "province_aggregate_rows_removed": 1,
+    "division_header_rows_removed": 9,
+    "district_rows_retained": 36,
+    "distinct_districts": 36,
+    "district_renames": {
+      "Bahwalnagar": "Bahawalnagar",
+      "R.Y.Khan": "Rahim Yar Khan",
+      "D.G. Khan": "Dera Ghazi Khan",
+      "T.T. Singh": "Toba Tek Singh",
+      "Mandi Baha-ud-Din": "Mandi Bahauddin"
+    },
+    "non_numeric_entries_converted_to_null": [
+      {
+        "district": "Chiniot",
+        "column": "1998",
+        "raw_value": "(Included in Jhang District)",
+        "note": "Non-numeric raw entry: (Included in Jhang District)"
+      },
+      {
+        "district": "Lahore",
+        "column": "Rural 2017 Census",
+        "raw_value": "-",
+        "note": "Not applicable (100% urban district in 2017 Census)"
+      },
+      {
+        "district": "Nankana Sahib",
+        "column": "1998",
+        "raw_value": "( Included in Sheikhupura District )",
+        "note": "Non-numeric raw entry: ( Included in Sheikhupura District )"
+      }
+    ],
+    "observations_generated": 216,
+    "null_observations": 3
+  },
+  "mortality": {
+    "file": "key-indicators-early-childhood-mortality-rates-by-district-the-punjab-number-of-mortalities-per-.csv",
+    "raw_rows": 45,
+    "raw_columns": [
+      "Indicators",
+      "Infant Mortality Rate",
+      "Child Mortality Rate",
+      "Under-five Mortality\nRate"
+    ],
+    "cleaned_columns": [
+      "Indicators",
+      "Infant Mortality Rate",
+      "Child Mortality Rate",
+      "Under-five Mortality Rate"
+    ],
+    "header_and_aggregate_rows_removed": 9,
+    "district_rows_retained": 36,
+    "distinct_districts": 36,
+    "district_renames": {
+      "RY Khan": "Rahim Yar Khan",
+      "DG Khan": "Dera Ghazi Khan",
+      "TT Singh": "Toba Tek Singh"
+    },
+    "observations_generated": 108,
+    "null_observations": 0
+  },
+  "hospital_beds": {
+    "file": "punjab-hospital-bed-statistics.xlsx",
+    "raw_rows": 929,
+    "exact_duplicate_rows_removed": 2,
+    "cleaned_rows": 927,
+    "distinct_hospitals": 309,
+    "distinct_districts": 36,
+    "null_category_before": 3,
+    "imputed_thq_rows": 3,
+    "category_typo_fixes": {
+      "Genral/Covid -> General/Covid": 60,
+      "Genral -> General": 6
+    },
+    "district_renames_and_tehsil_rollups": {
+      "DG Khan": "Dera Ghazi Khan",
+      "Murree": "Rawalpindi",
+      "Muzafargrah": "Muzaffargarh",
+      "RY Khan": "Rahim Yar Khan",
+      "Wazirabad": "Gujranwala",
+      "M. B Din": "Mandi Bahauddin",
+      "Rahim Yar Kh": "Rahim Yar Khan",
+      "Bahwalnagar": "Bahawalnagar",
+      "Mandi Bahuddin": "Mandi Bahauddin",
+      "T.T Singh": "Toba Tek Singh",
+      "Taxila": "Rawalpindi"
+    },
+    "arithmetic_mismatches": 0,
+    "negative_values": 0,
+    "observations_generated": 360,
+    "totals": {
+      "isolation_beds_allocated": 6106,
+      "hdu_beds_allocated": 3887,
+      "ventilators_allocated": 1073
+    }
+  },
+  "summary": {
+    "total_districts": 36,
+    "total_divisions": 9,
+    "total_indicators": 18,
+    "total_observations": 684,
+    "non_null_observations": 681,
+    "null_observations": 3
+  }
+}
